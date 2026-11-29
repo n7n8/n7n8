@@ -29,7 +29,9 @@ Aegis Authenticator（[Google Play](https://play.google.com/store/apps/details?i
 
 Google Authenticator（[Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)）
 
-微信小程序“数盾OTP”算是勉强可行选择<br>（清除小程序数据后仍能自动同步，但无法导出核心密钥）
+微信小程序算是勉强可行选择<br>
+“数盾OTP”：清除小程序数据后仍能自动同步，但无法导出核心密钥<br>
+“二次验证码Free2FA”：清除小程序数据后仍能自动同步，可以导出核心密钥
 
 ### 密码管理器选择
 
