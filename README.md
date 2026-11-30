@@ -32,6 +32,8 @@
 - [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
 - [roro2239/Stellar](https://github.com/roro2239/Stellar)
 
+可以在[awesome-shizuku](https://github.com/timschneeb/awesome-shizuku/blob/master/README_cn.md)获取更多信息
+
 ---
 
 ### 仓库、链接推荐
