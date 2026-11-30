@@ -22,7 +22,7 @@
 
 ---
 
-### ⚠️⚠️⚠️Shizuku 迁移指南⚠️⚠️⚠️
+### Shizuku 迁移指南
 
 [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)已经停更，且[在Android 17+出现兼容问题](https://github.com/bugragungoz/shizuqu/blob/main/docs/ANDROID17.md)！！！
 
