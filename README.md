@@ -30,7 +30,7 @@
 
 - [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
 - [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus)
-- [HmnDev-Tech/shevery](https://github.com/HmnDev-Tech/shevery)
+- [roro2239/Stellar](https://github.com/roro2239/Stellar)
 
 ---
 
