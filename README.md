@@ -22,6 +22,14 @@
 
 ---
 
+### ⚠️⚠️⚠️Shizuku 迁移指南⚠️⚠️⚠️
+
+[RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)已经停更，且[在Android 17+出现兼容问题](https://github.com/bugragungoz/shizuqu/blob/main/docs/ANDROID17.md)！！！
+
+建议使用以下分支项目↓
+
+---
+
 ### 仓库、链接推荐
 
 [n7n8/ah-browser-fragmentation](https://github.com/n7n8/ah-browser-fragmentation)
