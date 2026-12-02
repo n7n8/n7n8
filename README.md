@@ -59,6 +59,7 @@
 [![Bilibili](https://img.shields.io/badge/哔哩哔哩-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546980475210359)
 [![Zhihu](https://img.shields.io/badge/知乎-0084FF?style=for-the-badge&logo=zhihu&logoColor=white)](https://www.zhihu.com/people/hudgo)
 [![掘金](https://img.shields.io/badge/掘金-1E80FF?style=for-the-badge&logo=juejin&logoColor=white)](https://juejin.cn/user/2679930625209824)
+[![小红书](https://img.shields.io/badge/小红书-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/69b03c010000000033032aad)
 
 ### Emails
 
