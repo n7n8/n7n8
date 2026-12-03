@@ -42,7 +42,7 @@
 
 [个人瞎折腾教程](/Tips.md)
 
-[Shizuku-Configuration](./Shizuku-fork.md) — Shizuku 配置教程
+[Shizuku-Configuration](./Shizuku-fork.md) — Shizuku/adb 配置教程
 
 [Autofill-TOTP-Passkey](/Autofill-TOTP-Passkey.md) — TOTP 软件推荐；Passkey（尤其是 HyperOS）的配置指南
 
