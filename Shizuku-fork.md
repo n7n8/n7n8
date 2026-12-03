@@ -51,6 +51,6 @@ OPPO 把开发者选项里的[“禁止权限监控”改名并隐藏了](https:
 
 ### EMUI、HarmonyOS 2-4
 
-注：HarmonyOS 2-4 无法使用无线调试功能
+注：HarmonyOS 2-4 无法使用无线调试功能，只能通过电脑 adb 启动 Shizuku
 
 在“开发者选项”中开启「“仅充电”模式下允许 ADB 调试选项」。
