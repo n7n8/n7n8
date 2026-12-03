@@ -42,7 +42,7 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 
 要使用 `adb`，你首先需要在 Android 设备上打开 USB 调试功能，通常需要经过以下步骤：
 
-1. 打开系统设置，进入关于
+1. 打开系统设置，进入“关于”
 2. 连续 7 次点击 "Build number" 后看到类似 "You are a developer" 的提示
 3. 此时你应该可以在设置中找到“开发者选项”，进入后开启“USB 调试”
 4. 连接设备到电脑，在终端中输入 `adb devices`
@@ -60,6 +60,13 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 ---
 
 [Shizuku/adb 教程](https://shizuku.rikka.app/zh-hans/guide/setup)
+
+## 开启“无线调试”操作步骤
+
+1. 打开系统设置，进入“关于”
+2. 连续 7 次点击 "Build number" 后看到类似 "You are a developer" 的提示
+3. 此时你应该可以在设置中找到“开发者选项”，进入后开启“USB 调试”、“无线调试”
+4. 打开需要调试权限的 App（如 Shizuku-Next），点击“配对”或“启动”，这时设备会弹出提示，点击“允许”即可。
 
 ## Shizuku/adb 额外操作步骤
 
