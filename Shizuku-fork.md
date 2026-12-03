@@ -69,7 +69,7 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 
 ---
 
-[Shizuku/adb 教程](https://shizuku.rikka.app/zh-hans/guide/setup)
+教程来源：[Shizuku 用户手册](https://shizuku.rikka.app/zh-hans/guide/setup)
 
 ## Shizuku/adb 额外操作步骤
 
