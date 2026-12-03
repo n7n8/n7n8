@@ -10,9 +10,9 @@
 
 可以在[awesome-shizuku](https://github.com/timschneeb/awesome-shizuku/blob/master/README_cn.md)获取更多信息
 
-## Shizuku 额外操作步骤
+## Shizuku/adb 额外操作步骤
 
-[通用步骤](https://shizuku.rikka.app/zh-hans/guide/setup)
+[Shizuku/adb 通用步骤](https://shizuku.rikka.app/zh-hans/guide/setup)
 
 ### 所有设备
 
