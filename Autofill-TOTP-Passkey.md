@@ -137,7 +137,10 @@ adb shell pm uninstall --user 0 com.miui.passwords
 adb shell pm uninstall --user 0 com.miui.password
 ```
 
-如果有root，有可能通过卸载`com.miui.contentcatcher`解决通行密钥问题
+如果有root，可以安装 Xposed 模块[“修复澎湃系统通行密钥”](https://github.com/Xposed-Modules-Repo/io.github.howard20181.hyperpasskey/releases)
+
+或通过卸载`com.miui.contentcatcher`解决通行密钥问题
+
 ```
 adb shell pm uninstall --user 0 com.miui.contentcatcher
 ```
