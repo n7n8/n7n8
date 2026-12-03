@@ -28,6 +28,7 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
   
 2. 打开文件夹，右键选择
 
+   * Windows 11：在终端中打开（**无需按住 Shift 键即可显示**）
    * Windows 10：在此处打开 PowerShell 窗口（**需要按住 Shift 才会显示该选项**）
    * Windows 7：在此处打开命令行窗口（**需要按住 Shift 才会显示该选项**）
    * Mac 或 Linux：打开 Terminal（终端）
