@@ -121,7 +121,7 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 ### HyperOS Passkey 特殊解决方案
 
 > [!NOTE]
-> 小米国行手机在 HyperOS 2+ 的“设置”中把凭据提供程序的选择入口隐藏了。虽然有用户发现 HyperOS 3 可以通过“切换首选服务再切回来”的界面操作调出隐藏选项，但 HyperOS 4 之后这个方法被普遍报告已失效，ADB 被公认是有效的非 Root 绕过手段。
+> 小米国行手机在 HyperOS 2+ 的“设置”中把凭据提供程序的选择入口隐藏了。虽然有用户发现 HyperOS 2/3 可以通过“切换首选服务再切回来”的界面操作调出隐藏选项，但 HyperOS 4 之后这个方法被普遍报告已失效，ADB 被公认是有效的非 Root 绕过手段。
 
 卸载 HyperOS 系统自带的密码管理app：
 ```
