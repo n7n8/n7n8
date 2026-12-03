@@ -40,7 +40,7 @@ Bitwarden（[Google Play](https://play.google.com/store/apps/details?id=com.x8bi
 ### Android 通过 adb 设置 Autofill Service（涉及密码填充）
 
 > [!NOTE]
-> Android 8.0 及以上版本内置 Autofill Framework；Android 2.3-7.1 仅支持 Google Play services（Google 密码管理器），第三方密码管理器在 Android 5.0-7.1 只能通过“无障碍服务”变通实现
+> Android 8.0 及以上版本内置 Autofill Framework；Android 2.3-7.1 仅支持 Google Play services（Google 密码管理器）作为系统级密码填充，第三方密码管理器在 Android 4.3-7.1 只能通过“无障碍服务”变通实现
 
 > 前置条件：开发者设置中打开 `USB 调试`；如果是 HyperOS，需要打开 `USB 调试（安全设置）`
 
@@ -80,7 +80,7 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 ### Android 通过 adb 设置 Credential Service (涉及Passkey)（小米HyperOS通用）
 
 > [!NOTE]
-> Android 14 及以上版本内置 Credential Manager 接口；Android 9-13 仅支持 Google Play services（Google 密码管理器）作为 Credential Manager
+> Android 14 及以上版本内置 Credential Manager 接口；Android 9-13 仅支持 Google Play services（Google 密码管理器）作为 Credential Provider（Passkey 提供者）
 
 > 前置条件：开发者设置中打开 `USB调试`；如果是 HyperOS，需要打开 `USB 调试（安全设置）`
 
