@@ -39,6 +39,9 @@ Bitwarden（[Google Play](https://play.google.com/store/apps/details?id=com.x8bi
 
 ### Android 通过 adb 设置 Autofill Service（涉及密码填充）
 
+> [!NOTE]
+> Android 8.0 及以上版本内置 Autofill Framework；Android 2.3-7.1 仅支持 Google Play services（Google 密码管理器），第三方密码管理器在 Android 5.0-7.1 只能通过“无障碍服务”变通实现
+
 > 前置条件：开发者设置中打开 `USB 调试`；如果是 HyperOS，需要打开 `USB 调试（安全设置）`
 
 扫描此设备所有支持Autofill Service的app及其完整组件名：
