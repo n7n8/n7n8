@@ -131,7 +131,7 @@ adb shell pm uninstall --user 0 com.miui.passwords
 adb shell pm uninstall --user 0 com.miui.password
 ```
 
-如果有root，一个命令行解决通行密钥问题
+如果有root，有可能通过卸载`com.miui.contentcatcher`解决通行密钥问题
 ```
 adb shell pm uninstall --user 0 com.miui.contentcatcher
 ```
