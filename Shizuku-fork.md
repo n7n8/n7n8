@@ -100,6 +100,8 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 
 ### MIUI 8-14、HyperOS
 
+#### adb 权限受限
+
 在“开发者选项”中开启「USB调试（安全设置）」与「USB安装」。
 
 > [!NOTE]
@@ -111,9 +113,13 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 
 ### ColorOS 15-
 
+#### adb 权限受限
+
 在“开发者选项”中关闭「权限监控」。
 
 ### ColorOS 16+
+
+#### adb 权限受限
 
 > [!IMPORTANT]
 > OPPO 把开发者选项里的[“禁止权限监控”改名并隐藏了](https://bbs.oneplus.com/thread/2146095767897505795)，现在叫“禁用系统优化”（Disable system optimization），中文界面下不显示。
