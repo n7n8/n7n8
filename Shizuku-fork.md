@@ -12,6 +12,35 @@
 
 ## Shizuku/adb 通用操作步骤
 
+### 什么是 `adb`？
+
+Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟器实例或连接的 Android 设备进行通信。它可为各种设备操作提供便利，如安装和调试应用，并提供对 Unix shell（可用来在模拟器或连接的设备上运行各种命令）的访问。
+
+更多信息请查看 [Android Developer](https://developer.android.google.cn/studio/command-line/adb)。
+
+### 安装 `adb`
+
+1. 下载由 Google 提供的“SDK 平台工具”并解压至任意文件夹
+
+   * [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
+   * [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip)
+   * [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip)
+  
+2. 打开文件夹，右键选择
+
+   * Windows 10：在此处打开 PowerShell 窗口（**需要按住 Shift 才会显示该选项**）
+   * Windows 7：在此处打开命令行窗口（**需要按住 Shift 才会显示该选项**）
+   * Mac 或 Linux：打开 Terminal（终端）
+
+3. 输入 `adb` 如果可以看到一长串内容而不是提示找不到 adb 则表示成功
+
+::: tip 提示
+1. 请不要关闭该窗口，后面提到的“终端”都是指此窗口（如果关闭请重新进行第 2 步）。
+2. 如果使用 PowerShell 或是 Linux 及 Mac，所有 `adb` 都要替换成 `./adb`。
+:::
+  
+---
+
 [Shizuku/adb 教程](https://shizuku.rikka.app/zh-hans/guide/setup)
 
 ## Shizuku/adb 额外操作步骤
