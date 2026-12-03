@@ -114,7 +114,8 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 
 ### ColorOS 16+
 
-OPPO 把开发者选项里的[“禁止权限监控”改名并隐藏了](https://bbs.oneplus.com/thread/2146095767897505795)，现在叫“禁用系统优化”（Disable system optimization），中文界面下不显示。
+> [!IMPORTANT]
+> OPPO 把开发者选项里的[“禁止权限监控”改名并隐藏了](https://bbs.oneplus.com/thread/2146095767897505795)，现在叫“禁用系统优化”（Disable system optimization），中文界面下不显示。
 
 具体步骤：
 
