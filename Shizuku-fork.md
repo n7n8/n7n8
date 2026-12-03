@@ -70,6 +70,9 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 6. 在需要调试权限的 App（如 Shizuku-Next）的通知或小窗界面中，输入配对码完成配对
 7. 返回需要调试权限的 App（如 Shizuku-Next），启动服务
 
+> [!NOTE]
+> 首次配对成功后，因为某种原因（重启手机或手动停止服务），后续出现服务停止，只需确保已开启“无线调试”（对于部分 App 还需开启 WLAN），直接在 App 内点击“启动”即可。
+
 ---
 
 教程来源：[Shizuku 用户手册](https://shizuku.rikka.app/zh-hans/guide/setup)
