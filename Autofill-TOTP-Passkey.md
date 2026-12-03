@@ -80,7 +80,7 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 ### Android 通过 adb 设置 Credential Service (涉及Passkey)（小米HyperOS通用）
 
 > [!NOTE]
-> Android 14 及以上版本才内置 Credential Manager 接口；Android 9-13 仅支持 Google Play services（Google 密码管理器）作为 Credential Manager
+> Android 14 及以上版本内置 Credential Manager 接口；Android 9-13 仅支持 Google Play services（Google 密码管理器）作为 Credential Manager
 
 > 前置条件：开发者设置中打开 `USB调试`；如果是 HyperOS，需要打开 `USB 调试（安全设置）`
 
