@@ -10,7 +10,7 @@
 
 可以在[awesome-shizuku](https://github.com/timschneeb/awesome-shizuku/blob/master/README_cn.md)获取更多信息
 
-## Shizuku/adb 通用操作步骤
+## adb 通用操作步骤
 
 ### 什么是 `adb`？
 
