@@ -12,6 +12,8 @@
 
 ## Shizuku 额外操作步骤
 
+[通用步骤](https://shizuku.rikka.app/zh-hans/guide/setup)
+
 ### 所有设备
 
 保证 Shizuku 可以在后台运行。
