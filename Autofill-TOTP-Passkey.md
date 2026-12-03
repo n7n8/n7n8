@@ -76,6 +76,9 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 
 ### Android 通过 adb 设置 Credential Service (涉及Passkey)（小米HyperOS通用）
 
+> [!NOTE]
+> Android 14 及以上版本才内置 Credential Manager 接口；Android 9-13 仅支持 Google Play services（Google 密码管理器）作为 Credential Manager
+
 > 前置条件：开发者设置中打开 `USB调试`；如果是 HyperOS，需要打开 `USB 调试（安全设置）`
 
 扫描此设备所有支持Credential Service的app及其完整组件名：
@@ -95,7 +98,7 @@ adb shell settings get secure credential_service
 adb shell settings get secure credential_service_primary
 ```
 
-更改当前Credential Service启用列表及首选（以Google密码管理器为例）：
+更改当前 Credential Service 启用列表及首选（以Google密码管理器为例）：
 
 建议：在 `adb shell settings put secure credential_service` 之后添加所有你需要开启的凭据服务（多个凭据服务名以冒号 `:` 分隔）；在 `adb shell settings put secure credential_service_primary` 之后只设置一个你优先选择的凭据服务。
 
