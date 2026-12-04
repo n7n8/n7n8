@@ -83,7 +83,7 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 - 1Password：`com.onepassword.android/.autofill.services.AutofillService`
 - Dashlane：`com.dashlane/.autofillapi.AutoFillAPIService`
 - Monica：`takagi.ru.monica/.autofill_ng.MonicaAutofillServiceNg`
-- 小米密码管理：`com.miui.passwords/.newautofill.MiuiAutofillService`
+- 小米密码管理（HyperOS 3/4 新版）：`com.miui.passwords/.newautofill.MiuiAutofillService`
 
 ### Android 通过 adb 设置 Credential Service (涉及Passkey)（小米HyperOS通用）
 
