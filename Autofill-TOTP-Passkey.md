@@ -130,8 +130,8 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 - 1Password：`com.onepassword.android/.autofill.services.CredentialManagerService`
 - Dashlane：`com.dashlane/.credentialmanager.DashlaneCredentialProviderService`
 - Monica：`takagi.ru.monica/.passkey.MonicaCredentialProviderService`
-- 小米密码管理［不推荐］：`com.miui.contentcatcher/com.miui.credential.provider.XiaomiCredentialProviderService`
-- 小米密码管理（新版）［不推荐］`com.miui.passwords/.credential.provider.XiaomiCredentialProviderService`
+- 小米密码管理（HyperOS 2）［不推荐］：`com.miui.contentcatcher/com.miui.credential.provider.XiaomiCredentialProviderService`
+- 小米密码管理（HyperOS 3/4 新版）［不推荐］`com.miui.passwords/.credential.provider.XiaomiCredentialProviderService`
 
 ### HyperOS Passkey 特殊解决方案
 
