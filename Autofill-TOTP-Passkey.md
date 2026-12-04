@@ -40,7 +40,7 @@ Google Authenticator（[Google Play](https://play.google.com/store/apps/details?
 
 ### 密码管理器选择
 
-Bitwarden（[Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden) [GitHub](https://github.com/bitwarden/android) [适用于 F-Droid 的第三方软件源](https://mobileapp.bitwarden.com/fdroid/repo?fingerprint=BC54EA6FD1CD5175BCCCC47C561C5726E1C3ED7E686B6DB4B18BAC843A3EFE6C)）
+Bitwarden（[Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden) [GitHub](https://github.com/bitwarden/android) [F-Droid 第三方仓库](https://mobileapp.bitwarden.com/fdroid/repo?fingerprint=BC54EA6FD1CD5175BCCCC47C561C5726E1C3ED7E686B6DB4B18BAC843A3EFE6C)）
 
 KeePassDX（[Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) [GitHub](https://github.com/Kunzisoft/KeePassDX/releases) [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)）
 
