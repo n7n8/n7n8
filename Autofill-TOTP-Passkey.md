@@ -44,6 +44,8 @@ Bitwarden（[Google Play](https://play.google.com/store/apps/details?id=com.x8bi
 
 KeePassDX（[Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) [GitHub](https://github.com/Kunzisoft/KeePassDX/releases) [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)）
 
+Google Password Manager：预装 Google Play services 的 Android 设备支持
+
 ### Android 通过 adb 设置 Autofill Service（涉及密码填充）
 
 > [!NOTE]
