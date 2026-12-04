@@ -28,7 +28,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 Aegis Authenticator（[Google Play](https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis) [GitHub](https://github.com/beemdevelopment/Aegis/releases) [F-Droid](https://f-droid.org/packages/com.beemdevelopment.aegis/)）
 
-2FAS Auth（[Google Play](https://play.google.com/store/apps/details?id=com.twofasapp.pass) [GitHub](https://github.com/twofas/2fas-pass-android/releases)）
+2FAS Auth（[Google Play](https://play.google.com/store/apps/details?id=com.twofasapp) [GitHub](https://github.com/twofas/2fas-android/releases)）
 
 Google Authenticator（[Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)）
 
