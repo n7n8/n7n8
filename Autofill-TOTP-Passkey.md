@@ -81,6 +81,7 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 - Yandex：`com.yandex.browser/.autofill.service.ExternalAutofillService`
 - KeePassDX Free：`com.kunzisoft.keepass.free/com.kunzisoft.keepass.credentialprovider.autofill.KeeAutofillService`
 - 1Password：`com.onepassword.android/.autofill.services.AutofillService`
+- Dashlane：`com.dashlane/.autofillapi.AutoFillAPIService`
 - Monica：`takagi.ru.monica/.autofill_ng.MonicaAutofillServiceNg`
 - 小米密码管理：`com.miui.passwords/.newautofill.MiuiAutofillService`
 
@@ -127,6 +128,7 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 - Microsoft Edge（Microsoft 密码管理器）：`com.microsoft.emmx/org.chromium.chrome.browser.webauthn.edge.PasskeyCredentialProviderService`
 - KeePassDX Free：`com.kunzisoft.keepass.free/com.kunzisoft.keepass.credentialprovider.passkey.PasskeyProviderService`
 - 1Password：`com.onepassword.android/.autofill.services.CredentialManagerService`
+- Dashlane：`com.dashlane/.credentialmanager.DashlaneCredentialProviderService`
 - Monica：`takagi.ru.monica/.passkey.MonicaCredentialProviderService`
 - 小米密码管理［不推荐］：`com.miui.contentcatcher/com.miui.credential.provider.XiaomiCredentialProviderService`
 - 小米密码管理（新版）［不推荐］`com.miui.passwords/.credential.provider.XiaomiCredentialProviderService`
