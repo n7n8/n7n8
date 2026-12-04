@@ -32,13 +32,17 @@ Aegis Authenticator（[Google Play](https://play.google.com/store/apps/details?i
 
 Google Authenticator（[Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)）
 
-微信小程序算是勉强可行选择<br>
-“二次验证码Free2FA”：清除小程序数据后仍能自动同步，可以导出核心密钥<br>
-“数盾OTP”：清除小程序数据后仍能自动同步，但无法导出核心密钥
+微信小程序（算是勉强可行选择）：
+
+①“二次验证码Free2FA”：清除小程序数据后仍能自动同步，可以导出核心密钥
+
+②“数盾OTP”：清除小程序数据后仍能自动同步，但无法导出核心密钥
 
 ### 密码管理器选择
 
 Bitwarden（[Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden) [GitHub](https://github.com/bitwarden/android) [F-Droid](https://mobileapp.bitwarden.com/fdroid/repo?fingerprint=BC54EA6FD1CD5175BCCCC47C561C5726E1C3ED7E686B6DB4B18BAC843A3EFE6C)）
+
+KeePassDX（[Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) [GitHub](https://github.com/Kunzisoft/KeePassDX/releases) [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)）
 
 ### Android 通过 adb 设置 Autofill Service（涉及密码填充）
 
