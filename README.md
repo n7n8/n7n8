@@ -65,6 +65,8 @@
 [![掘金](https://img.shields.io/badge/掘金-1E80FF?style=for-the-badge&logo=juejin&logoColor=white)](https://juejin.cn/user/2679930625209824)
 [![小红书](https://img.shields.io/badge/小红书-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/69b03c010000000033032aad)
 
+[**STOP USING CSDN!**](https://stopusingthe.github.io/CSDN/)
+
 ### Emails
 
 <hud.gogogo@gmail.com>
