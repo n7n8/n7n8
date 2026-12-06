@@ -38,7 +38,7 @@
 
 ### 仓库、链接推荐
 
-[n7n8/ah-browser-fragmentation](https://github.com/n7n8/ah-browser-fragmentation)
+[n7n8/ah-browser-fragmentation](https://github.com/n7n8/ah-browser-fragmentation) — 记录中国大陆 Android 浏览器的 Chromium 版本碎片化
 
 [个人瞎折腾教程](/Tips.md)
 
