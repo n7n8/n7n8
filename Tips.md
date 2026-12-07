@@ -118,11 +118,3 @@ internet://debug
 <https://dldir1v6.qq.com/weixin/android/wxweb/updateConfig_dev.xml> 开发版
 
 <https://dldir1v6.qq.com/weixin/android/wxweb/updateConfig.xml> 正式版
-
----
-
-### 特别感谢
-
-[小米打开谷歌菜单](https://web.vip.miui.com/page/info/mio/mio/detail?app_version=dev.20051&postId=37895838)
-
-[【DP】小米 17 Ultra 国行 HyperOS 4 如何关闭 Google 自动验证电话号码（设置里找不到Google的解决办法）](https://www.uscardforum.com/t/topic/542874)
