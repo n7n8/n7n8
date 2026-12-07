@@ -1,6 +1,8 @@
 > [!IMPORTANT]
 >
 > 2019年5月16日，[美国政府将华为列入实体清单](https://www.federalregister.gov/documents/2019/05/21/2019-10616/addition-of-entities-to-the-entity-list)。清单上的企业购买或获取美国技术需要获得许可。[谷歌称其遵守这一命令](https://www.cnbc.com/2019/05/19/google-suspends-some-business-with-huawei-after-trump-blacklist.html)，此后华为新机型无法预装 Google Mobile Services (GMS)。
+>
+> 华为 Mate 30 系列是首批受影响的机型。
 
 ### 打开“Google设置”（小米、荣耀国行手机可能有麻烦）
 
