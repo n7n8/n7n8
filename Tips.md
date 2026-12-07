@@ -1,24 +1,3 @@
-### 打开“Google设置”（小米、荣耀国行手机可能有麻烦）
-
-adb命令行
-
-```
-adb shell am start -n com.google.android.gms/com.google.android.gms.app.settings.GoogleSettingsIALink
-```
-
-Package Name：`com.google.android.gms`
-
-Activity：`com.google.android.gms.app.settings.GoogleSettingsIALink`
-
-Activity启动器推荐：
-<https://github.com/sdex/ActivityManager>
-
-### CN-GMS 标签手机（Google Play无法自更新）更新 Google Play 入口
-
-[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/)
-
-[APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)
-
 ### HyperOS 隐藏小白条
 ```
 adb shell settings put global hide_gesture_line 1
