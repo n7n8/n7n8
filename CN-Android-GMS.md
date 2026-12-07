@@ -5,7 +5,7 @@
 > 华为 Mate 30 系列、P40 系列是首批受影响的机型。
 
 > [!NOTE]
-> 大约在 2021 年，主流国行 Android 手机厂商开始预装 Google Mobile Services (GMS)，并在设置中提供“谷歌基础服务”开关。部分低端手机除外。
+> 大约在 2021 年（荣耀则是大约在 2023 年底），**除华为之外的**国行 Android 手机厂商开始预装 Google Mobile Services (GMS)，并在设置中提供“谷歌基础服务”开关。部分低端手机除外。
 >
 > 默认情况下，Google Play Store 在国内系统上是以“空壳”占位，名为 Google Play Services Updater，手动更新后，它将出现在你的桌面上
 
