@@ -105,7 +105,7 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 在“开发者选项”中开启「USB调试（安全设置）」与「USB安装」。
 
 > [!NOTE]
-> 系统强制要求[设备联网并登录小米账号](https://web.vip.miui.com/page/info/mio/mio/detail?postId=11861586)（后续版本中增加了需插入 SIM 卡的校验机制）
+> 系统强制要求[设备联网并登录小米账号](https://web.vip.miui.com/page/info/mio/mio/detail?postId=11861586)（国行后续版本中增加了需插入 SIM 卡的校验机制）
 
 #### “输入配对码”后没有输入框或立刻提示失败
 
