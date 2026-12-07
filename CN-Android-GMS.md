@@ -31,13 +31,17 @@ Activity启动器推荐：
 
 ### CN-GMS 标签手机（Google Play无法自更新）更新 Google Play 入口
 
-[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/) [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)
+[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/) [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp) [apkz](https://www.apkz.com/app/com.android.vending/zh_cn.html)
 
 ### System services 的部分 app 的更新入口
 
 [Google Play services](https://play.google.com/store/apps/details?id=com.google.android.gms)
 
 [Android System WebView](https://play.google.com/store/apps/details?id=com.google.android.webview)
+
+### HyperOS 实现 FCM 推送保活
+
+GitHub 仓库推荐：[FCMGuard-HyperOS](https://github.com/ReedGAOOO/FCMGuard-HyperOS)
 
 ### root 条件下去除 CN-GMS 标签
 
