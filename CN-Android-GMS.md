@@ -33,6 +33,12 @@ Activity启动器推荐：
 
 [APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/) [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)
 
+### System services 的部分 app 的更新入口
+
+[Google Play services](https://play.google.com/store/apps/details?id=com.google.android.gms)
+<br>
+[Android System WebView](https://play.google.com/store/apps/details?id=com.google.android.webview)
+
 ### root 条件下去除 CN-GMS 标签
 
 Magisk 模块推荐：[Unlock CN GMS](https://github.com/fei-ke/unlock-cn-gms)
