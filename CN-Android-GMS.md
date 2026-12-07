@@ -31,9 +31,7 @@ Activity启动器推荐：
 
 ### CN-GMS 标签手机（Google Play无法自更新）更新 Google Play 入口
 
-[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/)
-
-[APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)
+[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/) [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)
 
 ### root 条件下去除 CN-GMS 标签
 
