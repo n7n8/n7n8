@@ -31,6 +31,10 @@ Activity启动器推荐：
 
 ### CN-GMS 标签手机（Google Play无法自更新）更新 Google Play 入口
 
+> [!NOTE]
+> 
+> 小米、vivo、OPPO、荣耀、联想、三星、中兴 手机用户也可以到应用商店搜索“Google Play”
+
 [APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/) [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp) [apkz](https://www.apkz.com/app/com.android.vending/zh_cn.html)
 
 ### System services 的部分 app 的更新入口
