@@ -52,6 +52,8 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 
 确保表格里标注的最低 Android 版本小于或等于你手机当前的 Android 版本。
 
+非华为手机用户可通过 “设置” > “关于手机” 或类似方法查看 Android 版本；HarmonyOS 2/3/4 用户可以通过 adb 命令`adb shell getprop ro.build.version.release`查看 Android 版本
+
 ## `.apk` 及 `.apks` 安装
 
 ### apk 安装工具（需要授权方式）
