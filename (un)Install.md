@@ -58,7 +58,7 @@ bundletool install-apks --apks=/path/to/app.apks
 
 ### 下载中国大陆 Android app
 
-> 华为、小米、vivo、OPPO、荣耀 国行手机用户请忽略这一节。（本节写给 Pixel / 类原生刷机等设备）
+> 国行 Android 手机用户请忽略这一节。（本节写给 Pixel / 类原生刷机等设备）
 
 仅应用商店 app：[酷安](https://www.coolapk.com/)
 
