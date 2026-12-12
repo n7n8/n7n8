@@ -74,7 +74,7 @@ bundletool install-apks --apks=/path/to/app.apks
 
 ### 卸载 app 的 adb 命令
 
-针对默认主用户(`User 0`)卸载，适用于部分系统 app
+针对默认主用户(`user 0`)卸载，适用于部分系统 app
 ```
 adb shell pm uninstall --user 0 <应用包名>
 ```
