@@ -4,19 +4,21 @@ apk 安装工具（需要授权方式）：[InstallerX Revived](https://github.c
 
 ## Android 应用商店
 
-### 下载国际商业 app
+### 下载国际 Android app
 
 [Google Play Store](https://play.google.com/)
 
-[Aurora Store](https://f-droid.org/en/packages/com.aurora.store/)
+[Aurora Store](https://f-droid.org/en/packages/com.aurora.store/) - 匿名访问 Google Play Store 的第三方客户端，适用于没有 gms 的 Android 手机
 
-### 下载国际开源 app
+### 下载开源 app
 
 [F-Droid](https://f-droid.org/)
 
+另外，你也可以在 GitHub 搜索部分开源 app。
+
 ### 下载中国大陆 Android app
 
-[腾讯应用宝](https://sj.qq.com/) [联想应用商店](https://3g.lenovomm.com/)
+[腾讯应用宝](https://sj.qq.com/) [联想应用商店](https://3g.lenovomm.com/) [酷安](https://www.coolapk.com/)
 
 ### 从 GitHub/官网 直接跟踪更新
 
