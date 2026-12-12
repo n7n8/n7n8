@@ -24,7 +24,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
     - `arm64-v8a`、`x86_64`
 
 - `arm64-v8a` - 2016 年至今的绝大多数智能手机和平板使用
-- `armeabi-v7a` - 较老的 32 位 Android 手机、部分老旧智能电视盒
+- `armeabi-v7a` - 较老的 32 位 Android 手机、部分老旧智能电视盒使用
 - `x86_64` - 电脑上的部分安卓模拟器使用
 - `x86`
 
