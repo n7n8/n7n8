@@ -11,6 +11,9 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 
 ## APKMirror 的 apk 这么多，该怎么选择？
 
+> [!NOTE]
+> 大部分情况：Android 版本要求符合 → 架构选 `arm64-v8a`（拿不准就选 `universal`）→ DPI 可以选 `nodpi`、`xxhdpi`
+
 ### 文件格式
 
 - APK - 传统的单一安装包，下载后用手机自带的文件管理直接点击就能安装
