@@ -1,12 +1,26 @@
 ## .apk 及 .apks 安装
 
-apk 安装工具（需要授权方式）：[InstallerX Revived](https://github.com/wxxsfxyzm/InstallerX-Revived)
+### apk 安装工具（需要授权方式）
+
+[InstallerX Revived](https://github.com/wxxsfxyzm/InstallerX-Revived)
 
 授权方式列表：
 
 - root（[kernelSU](https://github.com/tiann/kernelSU) [APatch](https://github.com/bmax121/APatch)）
 - [Dhizuku](https://github.com/iamr0s/Dhizuku)
 - [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+
+### 安装 apk 的 adb 命令
+
+安装单个 `.apk` 文件
+```
+adb install 路径/应用名.apk
+```
+
+多包安装命令：
+```
+adb install-multiple base.apk split_config.arm64_v8a.apk ...
+```
 
 ## Android 应用商店
 
