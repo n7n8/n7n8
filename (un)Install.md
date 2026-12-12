@@ -6,4 +6,6 @@ apk 安装工具（需要授权方式）：[InstallerX Revived](https://github.c
 
 Google Play Store（[官网](https://play.google.com/)）
 
+F-Droid（[官网](https://f-droid.org/)）
+
 ### Android 应用卸载
