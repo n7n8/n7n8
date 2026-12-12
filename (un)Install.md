@@ -6,8 +6,8 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 System-level Spl
 
 - `.aab`：由 Android Studio 或 Gradle 构建命令直接编译生成的文件，专门用于上传到 Google Play 等支持 App Bundle 的应用商店。它本身不是安装包，不能安装到 Android 手机。
 - `.apks`：通过命令行工具 `bundletool` 从 `.aab` 文件转换生成的安装包文件。可以通过特定的 apk 安装工具或用特定命令安装。
-- `.apkm`：APKMirror 自创的安装包打包格式。可以通过特定的 apk 安装工具或用特定命令安装。
-- `.xapk`：APKPure 自创的安装包打包格式。可以通过特定的 apk 安装工具或用特定命令安装。
+- `.apkm`：APKMirror 自创的安装包打包格式。可以通过特定的 apk 安装工具安装。
+- `.xapk`：APKPure 自创的安装包打包格式。可以通过特定的 apk 安装工具安装。
 
 ## `.apk` 及 `.apks` 安装
 
