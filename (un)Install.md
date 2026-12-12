@@ -13,8 +13,8 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 
 ### 文件格式
 
-- APK
-- BUNDLE (`.apkm`)
+- APK - 传统的单一安装包，下载后用手机自带的文件管理直接点击就能安装
+- BUNDLE (`.apkm`) - APKMirror 自创的安装包打包格式。可以通过特定的 apk 安装工具安装，但安装门槛较高
 
 ### CPU 架构
 
@@ -32,6 +32,10 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 - `armeabi`
 - `mips64`
 - `mips`
+
+### 屏幕密度：DPI
+
+- `nodpi` - 包含自适应资源，能完美匹配任何分辨率的屏幕。
 
 ### 系统版本要求
 
