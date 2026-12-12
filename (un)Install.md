@@ -9,6 +9,34 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 - `.apkm`：APKMirror 自创的安装包打包格式。可以通过特定的 apk 安装工具安装。
 - `.xapk`：APKPure 自创的安装包打包格式。可以通过特定的 apk 安装工具安装。
 
+## APKMirror 的 apk 这么多，该怎么选择？
+
+### 文件格式
+
+- APK
+- BUNDLE (`.apkm`)
+
+### CPU 架构
+
+- universal：通用安装包，可能包含
+    - `arm64-v8a`、`armeabi-v7a`、`x86_64`、`x86`
+    - `arm64-v8a`、`armeabi-v7a`
+    - `arm64-v8a`、`x86_64`
+
+- `arm64-v8a` - 2016 年至今的绝大多数智能手机和平板使用
+- `armeabi-v7a` - 较老的 32 位 Android 手机、部分老旧智能电视盒
+- `x86_64` - 电脑上的部分安卓模拟器使用
+- `x86`
+
+极为罕见或已淘汰：
+- `armeabi`
+- `mips64`
+- `mips`
+
+### 系统版本要求
+
+确保表格里标注的最低 Android 版本小于或等于你手机当前的 Android 版本。
+
 ## `.apk` 及 `.apks` 安装
 
 ### apk 安装工具（需要授权方式）
