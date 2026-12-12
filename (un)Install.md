@@ -4,4 +4,6 @@ apk 安装工具（需要授权方式）：[InstallerX Revived](https://github.c
 
 ### Android 应用商店
 
+Google Play Store（[官网](https://play.google.com/)）
+
 ### Android 应用卸载
