@@ -44,7 +44,9 @@ bundletool install-apks --apks=/path/to/app.apks
 
 ### 下载国际 Android app
 
-[Google Play Store](https://play.google.com/) - 在预装 gms 的中国大陆 Android 手机，Google Play Store 在系统上是以“空壳”占位，名为 Google Play Services Updater，手动更新后，它将出现在你的桌面上。中国大陆 Android 旧机首次启动 Google Play Store 时，可能需要更新 Google Play services（[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-services/) [Uptodown](https://google-play-services.en.uptodown.com/android)），否则可能导致 Google 账号无法登录。更多内容，可参考 [CN-Android-GMS](/CN-Android-GMS.md)
+[Google Play Store](https://play.google.com/) - 大多数 Android 设备的默认应用商店
+
+在预装 gms 的中国大陆 Android 手机，Google Play Store 在系统上是以“空壳”占位，名为 Google Play Services Updater，手动更新后，它将出现在你的桌面上。中国大陆 Android 旧机首次启动 Google Play Store 时，可能需要更新 Google Play services（[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-services/) [Uptodown](https://google-play-services.en.uptodown.com/android)），否则可能导致 Google 账号无法登录。更多内容，可参考 [CN-Android-GMS](/CN-Android-GMS.md)
 
 [Aurora Store](https://f-droid.org/en/packages/com.aurora.store/) - 匿名访问 Google Play Store 的第三方客户端，适用于没有 gms 的 Android 手机
 
@@ -55,6 +57,8 @@ bundletool install-apks --apks=/path/to/app.apks
 另外，你也可以在 GitHub 搜索部分开源 app。
 
 ### 下载中国大陆 Android app
+
+> 小米、vivo、OPPO、荣耀 国行手机用户请忽略这一节。
 
 仅应用商店 app：[酷安](https://www.coolapk.com/)
 
