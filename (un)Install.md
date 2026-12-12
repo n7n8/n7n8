@@ -4,9 +4,9 @@ apk 安装工具（需要授权方式）：[InstallerX Revived](https://github.c
 
 ### Android 应用商店
 
-Google Play Store（[官网](https://play.google.com/)）
+[Google Play Store](https://play.google.com/)
 
-F-Droid（[官网](https://f-droid.org/)）
+[F-Droid](https://f-droid.org/)
 
 [联想应用商店](https://3g.lenovomm.com/)
 
