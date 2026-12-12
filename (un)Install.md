@@ -35,7 +35,7 @@ adb install 路径/应用名.apk
 adb install-multiple base.apk split_config.arm64_v8a.apk split_config.zh_CN.apk split_config.xxhdpi.apk ...
 ```
 
-`bundletool`
+`bundletool`，需要 adb 在 PATH 中，或加 `--adb=/path/to/adb`
 ```
 bundletool install-apks --apks=/path/to/app.apks
 ```
