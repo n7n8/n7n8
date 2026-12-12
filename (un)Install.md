@@ -1,5 +1,9 @@
 ## 什么是 `.apks`？
 
+Android 5.0（Lollipop，API 21，2014 年发布）开始引入 System-level Split APKs。但是，这个功能在当时近乎隐形。
+
+在 2018 年，Google 正式推出 Android App Bundle（AAB）发布格式，并在 2021 年强制要求所有 Google Play Store 新上架应用采用 AAB。
+
 ## `.apk` 及 `.apks` 安装
 
 ### apk 安装工具（需要授权方式）
