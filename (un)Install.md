@@ -48,6 +48,8 @@ bundletool install-apks --apks=/path/to/app.apks
 
 在预装 gms 的中国大陆 Android 手机，Google Play Store 在系统上是以“空壳”占位，名为 Google Play Services Updater，手动更新后，它将出现在你的桌面上。中国大陆 Android 旧机首次启动 Google Play Store 时，可能需要更新 Google Play services（[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-services/) [Uptodown](https://google-play-services.en.uptodown.com/android)），否则可能导致 Google 账号无法登录。更多内容，可参考 [CN-Android-GMS](/CN-Android-GMS.md)
 
+#### 如果你的手机没有 Google 移动服务
+
 [GBox](https://gboxlab.com/) - 能让没有 gms 的 Android 手机运行 Google Play 及各类谷歌系应用的沙盒虚拟化工具。
 
 [MicroG](https://github.com/microg/GmsCore) - 一个免费且开源的 Google 移动服务替代框架。可与 Aurora Store 搭配使用。
