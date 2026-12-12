@@ -5,7 +5,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 System-level Spl
 在 2018 年，Google 在 Google I/O 大会上正式推出 Android App Bundle（AAB）发布格式，并在 2021 年强制要求所有 Google Play Store 新上架应用采用 AAB。
 
 - `.aab`：由 Android Studio 或 Gradle 构建命令直接编译生成的文件，专门用于上传到 Google Play 等支持 App Bundle 的应用商店。它本身不是安装包，不能安装到 Android 手机。
-- `.apks`：通过命令行工具 `bundletool` 从 `.aab` 文件转换生成的安装包文件。可以通过特定的 apk 安装工具或用特定命令安装。
+- `.apks`：通过命令行工具 `bundletool` 从 `.aab` 文件转换生成的安装包文件。可以通过特定的 apk 安装工具或用特定命令安装。（它其实是一个 ZIP 压缩包，里面包含 base.apk + 若干按 ABI、语言、屏幕密度拆分的 split APK，`.apkm`、`.xapk`同理）
 - `.apkm`：APKMirror 自创的安装包打包格式。可以通过特定的 apk 安装工具安装。
 - `.xapk`：APKPure 自创的安装包打包格式。可以通过特定的 apk 安装工具安装。
 
