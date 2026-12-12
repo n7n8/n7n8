@@ -12,7 +12,7 @@ apk 安装工具（需要授权方式）：[InstallerX Revived](https://github.c
 
 ### 下载国际 Android app
 
-[Google Play Store](https://play.google.com/)
+[Google Play Store](https://play.google.com/) - 在预装 gms 的中国大陆 Android 手机，Google Play Store 在系统上是以“空壳”占位，名为 Google Play Services Updater，手动更新后，它将出现在你的桌面上。中国大陆 Android 旧机首次启动 Google Play Store 时，可能需要更新 Google Play services（[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-services/) [Uptodown](https://google-play-services.en.uptodown.com/android)），否则可能导致 Google 账号无法登录。更多内容，可参考 [CN-Android-GMS](/CN-Android-GMS.md)
 
 [Aurora Store](https://f-droid.org/en/packages/com.aurora.store/) - 匿名访问 Google Play Store 的第三方客户端，适用于没有 gms 的 Android 手机
 
