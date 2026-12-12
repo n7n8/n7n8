@@ -56,12 +56,12 @@ adb install-multiple base.apk split_config.arm64_v8a.apk ...
 
 ### 卸载 app 的 adb 命令
 
-（针对默认主用户(`User 0`)卸载，适用于部分系统 app）
+针对默认主用户(`User 0`)卸载，适用于部分系统 app
 ```
 adb shell pm uninstall --user 0 <应用包名>
 ```
 
-（针对所有用户卸载）
+针对所有用户卸载
 ```
 adb shell pm uninstall --user all <应用包名>
 ```
