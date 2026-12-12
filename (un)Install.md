@@ -47,3 +47,7 @@ adb shell pm uninstall --user 0 <应用包名>
 ```
 adb shell pm uninstall --user all <应用包名>
 ```
+
+app 卸载工具（需要 root/Shizuku 授权）：
+
+[Canta](https://github.com/samolego/Canta)
