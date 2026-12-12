@@ -24,17 +24,11 @@ apk 安装工具（需要授权方式）：[InstallerX Revived](https://github.c
 
 ### 下载中国大陆 Android app
 
-仅应用商店 app：
+仅应用商店 app：[酷安](https://www.coolapk.com/)
 
-[酷安](https://www.coolapk.com/)
+可用网页+应用商店 app：[腾讯应用宝](https://sj.qq.com/) [联想应用商店](https://3g.lenovomm.com/)
 
-可用网页+应用商店 app：
-
-[腾讯应用宝](https://sj.qq.com/) [联想应用商店](https://3g.lenovomm.com/)
-
-仅网页可用：
-
-[小米应用商店](https://m.app.mi.com/)
+仅网页可用：[小米应用商店](https://m.app.mi.com/)
 
 ### 从 GitHub/官网 直接跟踪更新
 
