@@ -4,7 +4,7 @@ apk 安装工具（需要授权方式）：[InstallerX Revived](https://github.c
 
 授权方式列表：
 
-- root
+- root（[kernelSU](https://github.com/tiann/kernelSU) [APatch](https://github.com/bmax121/APatch)）
 - [Dhizuku](https://github.com/iamr0s/Dhizuku)
 - [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
 
