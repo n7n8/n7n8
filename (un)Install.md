@@ -1,8 +1,13 @@
-## 什么是 `.apks`？
+## 什么是 `.apks`（及类似格式）？
 
 Android 5.0（Lollipop，API 21，2014 年发布）开始引入 System-level Split APKs。但是，这个功能在当时近乎隐形。
 
-在 2018 年，Google 正式推出 Android App Bundle（AAB）发布格式，并在 2021 年强制要求所有 Google Play Store 新上架应用采用 AAB。
+在 2018 年，Google 在 Google I/O 大会上正式推出 Android App Bundle（AAB）发布格式，并在 2021 年强制要求所有 Google Play Store 新上架应用采用 AAB。
+
+- `.aab`：由 Android Studio 或 Gradle 构建命令直接编译生成的文件，专门用于上传到 Google Play 等支持 App Bundle 的应用商店。它本身不是安装包，不能安装到 Android 手机。
+- `.apks`：通过命令行工具 `bundletool` 从 `.aab` 文件转换生成的安装包文件。可以通过特定的 apk 安装工具或用特定命令安装。
+- `.apkm`：APKMirror 自创的安装包打包格式。可以通过特定的 apk 安装工具或用特定命令安装。
+- `.xapk`：APKPure 自创的安装包打包格式。可以通过特定的 apk 安装工具或用特定命令安装。
 
 ## `.apk` 及 `.apks` 安装
 
@@ -25,7 +30,7 @@ adb install 路径/应用名.apk
 
 多包安装命令：
 ```
-adb install-multiple base.apk split_config.arm64_v8a.apk ...
+adb install-multiple base.apk split_config.arm64_v8a.apk split_config.zh_CN.apk split_config.xxhdpi.apk ...
 ```
 
 ## Android 应用商店
