@@ -50,6 +50,8 @@
 
 [CN-Android-GMS](/CN-Android-GMS.md) — 中国大陆 Android 的 GMS 踩坑笔记
 
+[(un)Install.md](/(un)Install.md) — 安装及卸载 app；应用商店列表
+
 ---
 
 网络连通性测试🤣：
