@@ -36,7 +36,7 @@ apk 安装工具（需要授权方式）：[InstallerX Revived](https://github.c
 
 ## Android 应用卸载
 
-卸载 app 的 adb 命令：
+### 卸载 app 的 adb 命令
 
 （针对默认主用户(`User 0`)卸载，适用于部分系统 app）
 ```
@@ -48,6 +48,6 @@ adb shell pm uninstall --user 0 <应用包名>
 adb shell pm uninstall --user all <应用包名>
 ```
 
-app 卸载工具（需要 root/Shizuku 授权）：
+### app 卸载工具（需要 root/Shizuku 授权）
 
 [Canta](https://github.com/samolego/Canta)
