@@ -28,11 +28,14 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 System-level Spl
 adb install 路径/应用名.apk
 ```
 
-多包安装命令：
+### 安装 apks 的命令
+
+`adb`，需要解压文件
 ```
 adb install-multiple base.apk split_config.arm64_v8a.apk split_config.zh_CN.apk split_config.xxhdpi.apk ...
 ```
 
+`bundletool`
 ```
 bundletool install-apks --apks=/path/to/app.apks
 ```
