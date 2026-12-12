@@ -2,6 +2,12 @@
 
 apk 安装工具（需要授权方式）：[InstallerX Revived](https://github.com/wxxsfxyzm/InstallerX-Revived)
 
+授权方式列表：
+
+- root
+- [Dhizuku](https://github.com/iamr0s/Dhizuku)
+- [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+
 ## Android 应用商店
 
 ### 下载国际 Android app
