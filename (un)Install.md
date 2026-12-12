@@ -79,12 +79,12 @@ bundletool install-apks --apks=/path/to/app.apks
 adb shell pm uninstall --user 0 <应用包名>
 ```
 
-恢复部分系统 app
-```
-adb shell cmd package install-existing <应用包名>
-```
-
 针对所有用户卸载
 ```
 adb shell pm uninstall --user all <应用包名>
+```
+
+恢复部分系统 app
+```
+adb shell cmd package install-existing <应用包名>
 ```
