@@ -50,7 +50,7 @@ Activity启动器推荐：
   </tr>
   <tr>
     <td align="center"><sup>System services</sup></td>
-    <td align="center">Google Webview</td>
+    <td align="center"><sup>Google Webview</sup></td>
   </tr>
 </table>
 
