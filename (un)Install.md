@@ -17,7 +17,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 ### 文件格式
 
 - APK - 传统的单一安装包，下载后用手机自带的文件管理直接点击就能安装
-- BUNDLE (`.apkm`) - APKMirror 自创的安装包打包格式。可以通过特定的 apk 安装工具安装，但安装门槛较高
+- BUNDLE (`.apkm`) - APKMirror 自创的安装包打包格式。可以通过特定的 apk 安装工具安装，但安装门槛较高。安装方法见「.apk 及 .apks 安装」一节
 
 ### CPU 架构
 
