@@ -119,7 +119,7 @@ bundletool install-apks --apks=/path/to/app.apks
 
 ### 从 GitHub/官网 直接跟踪更新
 
-[Obtainium](https://github.com/ImranR98/Obtainium)
+[Obtainium](https://github.com/ImranR98/Obtainium) - 支持 GitHub、GitLab、F-Droid、IzzyOnDroid、APKPure 以及直接的 APK 网页链接等 40 多种来源。
 
 ## Android 应用卸载
 
