@@ -25,5 +25,5 @@ adb shell pm uninstall --user 0 <应用包名>
 
 （针对所有用户卸载）
 ```
-adb shell pm uninstall <应用包名>
+adb shell pm uninstall --user all <应用包名>
 ```
