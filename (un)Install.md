@@ -66,7 +66,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 - [Dhizuku](https://github.com/iamr0s/Dhizuku) - 仅推荐用于新手机；必须清理账户与多用户环境才能启动（包括 OEM 账号、Google 账号）
 - [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
 
-🛑🛑🛑[RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)已经停更，且[在Android 17+出现兼容问题](https://github.com/bugragungoz/shizuqu/blob/main/docs/ANDROID17.md)，需要及时切换至 Fork 版🛑🛑🛑！！！参见 [Shizuku-Configuration](./Shizuku-fork.md)
+🛑 [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)已经停更，且[在Android 17+出现兼容问题](https://github.com/bugragungoz/shizuqu/blob/main/docs/ANDROID17.md)，需要及时切换至 Fork 版！！！参见 [Shizuku-Configuration](./Shizuku-fork.md)
 
 ### 安装 `.apk` 的 adb 命令
 
