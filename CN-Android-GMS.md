@@ -33,7 +33,7 @@ Activity启动器推荐：
 
 > [!NOTE]
 > 
-> 小米、vivo、OPPO、荣耀、联想 手机用户也可以到应用商店搜索“Google Play”，但是 OEM 应用商店渠道可能更新不及时。
+> 小米、vivo、OPPO、荣耀、联想 手机用户也可以到应用商店搜索“Google Play”，但是 OEM 应用商店渠道可能更新不及时。中国大陆 Android 旧机可能需要更新 Google Play services（[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-services/) [Uptodown](https://google-play-services.en.uptodown.com/android)），否则可能导致账号无法登录。
 
 [APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/) [Uptodown](https://google-play.en.uptodown.com/android) [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)
 
