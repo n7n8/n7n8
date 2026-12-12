@@ -21,14 +21,14 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 - [Dhizuku](https://github.com/iamr0s/Dhizuku)
 - [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
 
-### 安装 apk 的 adb 命令
+### 安装 `.apk` 的 adb 命令
 
 安装单个 `.apk` 文件
 ```
 adb install 路径/应用名.apk
 ```
 
-### 安装 apks 的命令
+### 安装 `.apks` 的命令
 
 `adb`，需要解压文件
 ```
