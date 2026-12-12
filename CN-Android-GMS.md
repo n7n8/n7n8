@@ -43,9 +43,16 @@ Activity启动器推荐：
 
 ### System services 的部分 app 的更新入口
 
-<img src="Media/System-Services.jpg" alt="System services" width="100" />
-
-<img src="Media/System-Webview.jpg" alt="Android System Webview" width="100" />
+<table>
+  <tr>
+    <td align="center"><img src="Media/System-Services.jpg" alt="System services" width="100" /></td>
+    <td align="center"><img src="Media/System-Webview.jpg" alt="Android System Webview" width="100" /></td>
+  </tr>
+  <tr>
+    <td align="center">System Services</td>
+    <td align="center">Android System Webview</td>
+  </tr>
+</table>
 
 [Google Play services](https://play.google.com/store/apps/details?id=com.google.android.gms)
 
