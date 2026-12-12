@@ -49,8 +49,8 @@ Activity启动器推荐：
     <td align="center"><img src="Media/System-Webview.jpg" alt="Android System Webview" width="100" /></td>
   </tr>
   <tr>
-    <td align="center">System Services</td>
-    <td align="center">Android System Webview</td>
+    <td align="center">System services</td>
+    <td align="center">Google Webview</td>
   </tr>
 </table>
 
