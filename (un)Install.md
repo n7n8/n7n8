@@ -145,6 +145,11 @@ adb shell pm uninstall --user 0 <应用包名>
 adb shell pm uninstall --user all <应用包名>
 ```
 
+禁用部分系统 app（针对默认主用户(`user 0`)）
+```
+adb shell pm suspend --user 0 <应用包名>
+```
+
 恢复部分系统 app
 ```
 adb shell cmd package install-existing <应用包名>
