@@ -58,7 +58,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 
 ### apk 安装工具（需要授权方式）
 
-[InstallerX Revived](https://github.com/wxxsfxyzm/InstallerX-Revived)
+<img src="https://wxxsfxyzm.github.io/InstallerX-Revived-Website/ic_launcher.svg" alt="InstallerX Revived" width="16" /> [InstallerX Revived](https://github.com/wxxsfxyzm/InstallerX-Revived)
 
 授权方式列表：
 
