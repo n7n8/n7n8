@@ -140,11 +140,6 @@ bundletool install-apks --apks=/path/to/app.apks
 adb shell pm uninstall --user 0 <应用包名>
 ```
 
-针对所有用户卸载
-```
-adb shell pm uninstall --user all <应用包名>
-```
-
 禁用部分系统 app（针对默认主用户(`user 0`)）
 ```
 adb shell pm suspend --user 0 <应用包名>
