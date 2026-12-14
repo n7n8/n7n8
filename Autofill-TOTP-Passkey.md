@@ -30,7 +30,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 - <img src="https://github.com/beemdevelopment/Aegis/blob/master/metadata/en-US/images/icon.png" alt="Aegis" width="16"/> Aegis Authenticator（[Google Play](https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis) [GitHub](https://github.com/beemdevelopment/Aegis/releases) [F-Droid](https://f-droid.org/packages/com.beemdevelopment.aegis/)）
 - 2FAS Auth（[Google Play](https://play.google.com/store/apps/details?id=com.twofasapp) [GitHub](https://github.com/twofas/2fas-android/releases)）
-- Google Authenticator（[Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)）
+- <img src="https://play-lh.googleusercontent.com/4qyuLCJkVpVfoIeu6b0ld6LkKzPHHby9ZilLbxhUZLK4f64o65oHGW-ZsuVe3LAWDVuIZpkQISmmVvA4-qnofw=w480-h960-rw" alt="Google Authenticator" width="16"/> Google Authenticator（[Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)）
 
 微信小程序（算是勉强可行选择）：
 
