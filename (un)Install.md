@@ -105,7 +105,7 @@ bundletool install-apks --apks=/path/to/app.apks
 
 [MicroG](https://github.com/microg/GmsCore) - 一个免费且开源的 Google 移动服务替代框架。可与 Aurora Store 搭配使用。
 
-[Aurora Store](https://f-droid.org/en/packages/com.aurora.store/) - 匿名访问 Google Play Store 的第三方客户端，适用于没有 gms 的 Android 手机
+<img src="/Media/favicon.svg" alt="Aurora Store" width="16" /> [Aurora Store](https://f-droid.org/en/packages/com.aurora.store/) - 匿名访问 Google Play Store 的第三方客户端，适用于没有 gms 的 Android 手机
 
 ### 下载开源 app
 
