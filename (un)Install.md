@@ -62,9 +62,11 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 
 授权方式列表：
 
-- root（[kernelSU](https://github.com/tiann/kernelSU) [APatch](https://github.com/bmax121/APatch)）
+- root
+  - [kernelSU](https://github.com/tiann/kernelSU)
+  - [APatch](https://github.com/bmax121/APatch)）
 - <img src="https://f-droid.org/repo/com.rosan.dhizuku/en-US/icon_elGvSe86v9ZNdprhDDNwsfc4Eeh2p1ZfcH1As09GGmE=.png" alt="Dhizuku" width="16" /> [Dhizuku](https://github.com/iamr0s/Dhizuku) - 仅推荐用于新手机；必须清理账户与多用户环境才能启动（包括 OEM 账号、Google 账号）
-- [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+- <img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
 
 > [!IMPORTANT]
 >
