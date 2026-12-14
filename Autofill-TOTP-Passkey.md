@@ -41,7 +41,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 ### 密码管理器选择
 
 - Bitwarden（[Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden) [GitHub](https://github.com/bitwarden/android) [F-Droid 第三方仓库](https://mobileapp.bitwarden.com/fdroid/repo?fingerprint=BC54EA6FD1CD5175BCCCC47C561C5726E1C3ED7E686B6DB4B18BAC843A3EFE6C)）
-- KeePassDX（[Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) [GitHub](https://github.com/Kunzisoft/KeePassDX/releases) [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)）
+- <img alt="KeePassDX" src="https://raw.githubusercontent.com/Kunzisoft/KeePassDX/master/art/icon.png" width="16"> KeePassDX（[Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) [GitHub](https://github.com/Kunzisoft/KeePassDX/releases) [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)）
 - Google Password Manager：预装 Google Play services 的 Android 设备支持
 
 ### Android 通过 adb 设置 Autofill Service（涉及密码填充）
