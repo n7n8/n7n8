@@ -109,7 +109,7 @@ bundletool install-apks --apks=/path/to/app.apks
 
 ### 下载开源 app
 
-<img src="/Media/Media/F-Droid_Logo.svg" alt="F-Droid" width="16" /> [F-Droid](https://f-droid.org/)
+<img src="/Media/F-Droid_Logo.svg" alt="F-Droid" width="16" /> [F-Droid](https://f-droid.org/)
 
 另外，你也可以在 GitHub 搜索部分开源 app。
 
