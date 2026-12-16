@@ -135,7 +135,7 @@ bundletool install-apks --apks=/path/to/app.apks
 
 <img src="https://raw.githubusercontent.com/samolego/Canta/master/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Canta" width="16" /> [Canta](https://github.com/samolego/Canta)
 
-[Hail 雹](https://github.com/aistra0528/Hail)
+<img src="/Media/hail.png" alt="Hail" width="16" /> [Hail 雹](https://github.com/aistra0528/Hail)
 
 ### 卸载 app 的 adb 命令
 
