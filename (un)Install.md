@@ -97,7 +97,9 @@ bundletool install-apks --apks=/path/to/app.apks
 
 <img src="/Media/google-play.svg" alt="Google Play" width="16" /> [Google Play Store](https://play.google.com/) - 大多数 Android 设备的默认应用商店
 
-在预装 gms 的中国大陆 Android 手机，Google Play Store 在系统上是以“空壳”占位，名为 Google Play Services Updater，手动更新后，它将出现在你的桌面上。中国大陆 Android 旧机首次启动 Google Play Store 时，可能需要更新 Google Play services（[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-services/) [Uptodown](https://google-play-services.en.uptodown.com/android)），否则可能导致 Google 账号无法登录。更多内容，可参考 [CN-Android-GMS](/CN-Android-GMS.md)
+在预装 gms 的中国大陆 Android 手机，Google Play Store 在系统上是以“空壳”占位，名为 Google Play Services Updater，手动更新后，它将出现在你的桌面上。
+
+中国大陆 Android 旧机首次启动 Google Play Store 时，可能需要更新 Google Play services（[APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-services/) [Uptodown](https://google-play-services.en.uptodown.com/android)），否则可能导致 Google 账号无法登录。更多内容，可参考 [CN-Android-GMS](/CN-Android-GMS.md)
 
 #### 如果你的手机没有 Google 移动服务
 
