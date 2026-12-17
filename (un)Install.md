@@ -133,9 +133,9 @@ bundletool install-apks --apks=/path/to/app.apks
 
 ### app 冻结/卸载工具（需要 root/Shizuku 授权）
 
-<img src="https://raw.githubusercontent.com/samolego/Canta/master/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Canta" width="16" /> [Canta](https://github.com/samolego/Canta)
-
 <img src="/Media/hail.png" alt="Hail" width="16" /> [Hail 雹](https://github.com/aistra0528/Hail) - Disable / Hide / Suspend / Uninstall Android apps without root.
+
+<img src="https://raw.githubusercontent.com/samolego/Canta/master/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Canta" width="16" /> [Canta](https://github.com/samolego/Canta)
 
 ### 卸载 app 的 adb 命令
 
