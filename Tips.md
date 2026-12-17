@@ -48,7 +48,7 @@ adb shell am start -n com.android.settings/.applications.ManageApplications
 如果只是想看看系统里是否藏着这个界面，可以用命令把它拉出来：
 
 ```
-adb shell am start -a android.settings.APP_LOCALE_SETTINGS -d "<应用包名>"
+adb shell am start -a android.settings.APP_LOCALE_SETTINGS -d "package:<应用包名>"
 ```
 
 把应用包名替换成你想改的 App（比如 `com.absinthe.libchecker` ）。如果系统支持，会直接跳到那个 App 的语言选择页。
