@@ -117,9 +117,16 @@ bundletool install-apks --apks=/path/to/app.apks
 
 > 国行 Android 手机用户请忽略这一节。（本节写给 Pixel / 类原生刷机等设备）
 
+| 渠道 | 网页 | 应用商店 App |
+| --- | --- | --- |
+| [酷安](https://www.coolapk.com/) | 不可用❎ | 可用✅ |
+| <img src="/Media/sjqq.svg" alt="腾讯应用宝" width="16" /> [腾讯应用宝](https://sj.qq.com/) | 可用✅ | 可用✅ |
+| <img src="/Media/lestore.png" alt="联想应用商店" width="16" /> [联想应用商店](https://3g.lenovomm.com/) | 可用✅ | 可用✅ |
+| [小米应用商店](https://m.app.mi.com/) | 可用✅ | 不可用❎ |
+
 仅应用商店 app：[酷安](https://www.coolapk.com/)
 
-可用网页+应用商店 app：<img src="/Media/sjqq.svg" alt="腾讯应用宝" width="16" /> [腾讯应用宝](https://sj.qq.com/) <img src="/Media/lestore.png" alt="联想应用商店" width="16" /> [联想应用商店](https://3g.lenovomm.com/)
+可用网页+应用商店 app：[腾讯应用宝](https://sj.qq.com/) [联想应用商店](https://3g.lenovomm.com/)
 
 仅网页可用：[小米应用商店](https://m.app.mi.com/)
 
