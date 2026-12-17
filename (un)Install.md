@@ -119,7 +119,7 @@ bundletool install-apks --apks=/path/to/app.apks
 
 仅应用商店 app：[酷安](https://www.coolapk.com/)
 
-可用网页+应用商店 app：[腾讯应用宝](https://sj.qq.com/) [联想应用商店](https://3g.lenovomm.com/)
+可用网页+应用商店 app：<img src="/Media/sjqq.svg" alt="腾讯应用宝" width="16" /> [腾讯应用宝](https://sj.qq.com/) [联想应用商店](https://3g.lenovomm.com/)
 
 仅网页可用：[小米应用商店](https://m.app.mi.com/)
 
