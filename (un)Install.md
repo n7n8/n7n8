@@ -124,12 +124,6 @@ bundletool install-apks --apks=/path/to/app.apks
 | <img src="/Media/lestore.png" alt="联想应用商店" width="16" /> [联想应用商店](https://3g.lenovomm.com/) | 可用✅ | 可用✅ |
 | [小米应用商店](https://m.app.mi.com/) | 可用✅ | 不可用❎ |
 
-仅应用商店 app：[酷安](https://www.coolapk.com/)
-
-可用网页+应用商店 app：[腾讯应用宝](https://sj.qq.com/) [联想应用商店](https://3g.lenovomm.com/)
-
-仅网页可用：[小米应用商店](https://m.app.mi.com/)
-
 ### 从 GitHub/官网 直接跟踪更新
 
 <img src="https://github.com/ImranR98/Obtainium/blob/main/assets/graphics/icon_small.png" alt="Obtainium" width="16" /> [Obtainium](https://github.com/ImranR98/Obtainium) - 支持 GitHub、GitLab、F-Droid、IzzyOnDroid、APKPure 以及直接的 APK 网页链接等 40 多种来源。
