@@ -103,7 +103,7 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 #### adb 权限受限
 
 <details>
-  <summary>点击查看 MIUI USB 设置截图（英文 / 中文）</summary>
+  <summary><u>点击查看 MIUI USB 设置截图（英文 / 中文）</u></summary>
   <br>
   <img src="Media/MIUI.jpg" alt="USB" width="350" />
   <img src="Media/MIUI-zh.jpg" alt="USB" width="350" />
@@ -134,7 +134,7 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 具体步骤：
 
 <details>
-  <summary>点击查看 ColorOS adb 设置截图</summary>
+  <summary><u>点击查看 ColorOS adb 设置截图</u></summary>
   <br>
   <img src="Media/ColorOS 16 Language.jpg" alt="Language" width="360" />
   <img src="Media/ColorOS 16.jpg" alt="Disable system optimization" width="360" />
