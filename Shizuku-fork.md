@@ -130,8 +130,8 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 
 <table>
   <tr>
-    <td align="center"><img src="Media/ColorOS 16 Language.jpg" alt="System services" width="400" /></td>
-    <td align="center"><img src="Media/ColorOS 16.jpg" alt="Android System Webview" width="400" /></td>
+    <td align="center"><img src="Media/ColorOS 16 Language.jpg" alt="System services" width="100" /></td>
+    <td align="center"><img src="Media/ColorOS 16.jpg" alt="Android System Webview" width="100" /></td>
   </tr>
 </table>
 
