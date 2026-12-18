@@ -128,12 +128,9 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 
 具体步骤：
 
-<table>
-  <tr>
-    <td align="center"><img src="Media/ColorOS 16 Language.jpg" alt="System services" width="100" /></td>
-    <td align="center"><img src="Media/ColorOS 16.jpg" alt="Android System Webview" width="100" /></td>
-  </tr>
-</table>
+<img src="Media/ColorOS 16 Language.jpg" alt="Language" width="360" />
+
+<img src="Media/ColorOS 16.jpg" alt="Disable system optimization" width="360" />
 
 1. 切换系统语言为English；
 2. 在“Developer options”中开启“Disable system optimization“（开启后部分系统界面会回退到原生安卓样式）。
