@@ -102,7 +102,9 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 
 #### adb 权限受限
 
-<img src="Media/MIUI.jpg" alt="System services" width="100" />
+<img src="Media/MIUI.jpg" alt="USB" width="350" />
+
+<img src="Media/MIUI-zh.jpg" alt="USB" width="350" />
 
 在“开发者选项”中开启「USB调试（安全设置）」与「USB安装」。
 
