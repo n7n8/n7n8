@@ -175,11 +175,15 @@ adb shell pm uninstall --user 0 com.miui.password
 adb shell pm uninstall --user 0 com.miui.contentcatcher
 ```
 
-③Authnkey 可以修复：
-- HyperOS 手机的硬件通行密钥问题
+#### 修复硬件密钥支持
+
+Authnkey 可以修复：
+- HyperOS 手机的硬件密钥支持缺失问题
 - 可能的 Firefox 通行密钥问题（与“由一个提供者变为多个提供者”有关）
 
-④HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面。下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
+#### 优化“创建通行密钥”、“使用通行密钥登录”界面
+
+HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面。下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
 
 ---
 
