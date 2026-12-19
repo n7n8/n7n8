@@ -159,6 +159,19 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 >
 > HyperOS 4.0.100.1 Beta版 更新说明包含：「新增 支持三方密码管理器，通过身份验证后，自动填充通行密钥」
 
+#### 修复硬件密钥支持
+
+[Authnkey](https://github.com/mimi89999/Authnkey) 可以修复：
+- HyperOS 手机的硬件密钥支持缺失问题
+- 可能的 Firefox 通行密钥问题（与“由一个提供者变为多个提供者”有关）
+
+#### 优化“创建通行密钥”、“使用通行密钥登录”界面
+
+HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面，但无法改变“设置”中隐藏的凭据提供程序的选择入口。
+
+- 下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
+- 安装教程：[(un)Install - .apk 及 .apks 安装](/(un)Install.md#apk-%E5%8F%8A-apks-%E5%AE%89%E8%A3%85)
+
 #### 卸载 HyperOS 系统自带的“密码管理”
 
 ```
@@ -177,19 +190,6 @@ adb shell pm uninstall --user 0 com.miui.password
 ```
 adb shell pm uninstall --user 0 com.miui.contentcatcher
 ```
-
-#### 修复硬件密钥支持
-
-[Authnkey](https://github.com/mimi89999/Authnkey) 可以修复：
-- HyperOS 手机的硬件密钥支持缺失问题
-- 可能的 Firefox 通行密钥问题（与“由一个提供者变为多个提供者”有关）
-
-#### 优化“创建通行密钥”、“使用通行密钥登录”界面
-
-HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面，但无法改变“设置”中隐藏的凭据提供程序的选择入口。
-
-- 下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
-- 安装教程：[(un)Install - .apk 及 .apks 安装](/(un)Install.md#apk-%E5%8F%8A-apks-%E5%AE%89%E8%A3%85)
 
 ---
 
