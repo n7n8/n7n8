@@ -50,7 +50,6 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 4. 连接设备到电脑，在终端中输入 `adb devices`
 5. 此时设备上会出现“是否允许调试”的对话框，勾选“总是允许”后确认
 6. 再次在终端中输入 `adb devices`，如无问题将会看到类似如下内容
-
    ```
    List of devices attached
    XXX      device
