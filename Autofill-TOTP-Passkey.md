@@ -54,7 +54,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free)
    - [GitHub](https://github.com/Kunzisoft/KeePassDX/releases)
    - [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)
-- <img src="/Media/google-password-manager.svg" alt="Google Password Manager" width="16"/> Google Password Manager：预装 Google Play services 的 Android 设备支持
+- <img src="/Media/google-password-manager.svg" alt="Google Password Manager" width="16"/> Google Password Manager - 预装 Google Play services 的 Android 设备支持
 
 ### Android 通过 adb 设置 Autofill Service（涉及密码填充）
 
