@@ -40,7 +40,6 @@ Activity启动器推荐：
 - [APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/)
 - [Uptodown](https://google-play.en.uptodown.com/android)
 - [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)
-
 - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.android.vending)
 - [小米应用商店](https://m.app.mi.com/details?id=com.android.vending)
 - [联想应用商店](https://3g.lenovomm.com/redsea/com.android.vending)
