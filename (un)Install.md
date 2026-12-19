@@ -99,9 +99,13 @@ bundletool install-apks --apks=/path/to/app.apks
 <img src="/Media/google-play.svg" alt="Google Play" width="16" /> [Google Play Store](https://play.google.com/) - 大多数 Android 设备的默认应用商店
    
    手动更新入口：
-   - [APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/)
-   - [Uptodown](https://google-play.en.uptodown.com/android)
-   - [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)
+    - [APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/)
+    - [Uptodown](https://google-play.en.uptodown.com/android)
+    - [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)
+    - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.android.vending)
+    - [小米应用商店](https://m.app.mi.com/details?id=com.android.vending)
+    - [联想应用商店](https://3g.lenovomm.com/redsea/com.android.vending)
+    - [apkz](https://www.apkz.com/app/com.android.vending/zh_cn.html)
 
 > [!NOTE]
 > 在预装 gms 的中国大陆 Android 手机，Google Play Store 在系统上是以“空壳”占位，名为 Google Play Services Updater，手动更新后，它将出现在你的桌面上。
