@@ -155,7 +155,7 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 > [!NOTE]
 > 小米国行手机在 HyperOS 2+ 的“设置”中把凭据提供程序的选择入口隐藏了。虽然有用户发现 HyperOS 2/3 可以通过“切换首选服务再切回来”的界面操作调出隐藏选项，但 HyperOS 4 之后这个方法被普遍报告已失效，ADB 被公认是有效的非 Root 绕过手段。
 >
-> [有消息](https://v.douyin.com/EMLDyRLZKaQ/)说明，HyperOS 4.0.100 终于修好通行密钥了（目前为 Beta 版）。
+> 有消息（[抖音](https://v.douyin.com/EMLDyRLZKaQ/) [IT之家](https://m.ithome.com/html/1043641.htm)）说明，HyperOS 4.0.100 终于修好通行密钥了（目前为 Beta 版）。
 >
 > HyperOS 4.0.100 说明包含：「新增 支持三方密码管理器，通过身份验证后，自动填充通行密钥」
 
