@@ -28,9 +28,15 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 > 如果无法直接访问 F-Droid：[清华源](https://mirrors.tuna.tsinghua.edu.cn/fdroid/repo/?fingerprint=43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB) [CERNET 联合镜像](https://mirrors.cernet.edu.cn/fdroid/repo/?fingerprint=43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB)
 
-- <img src="https://github.com/beemdevelopment/Aegis/blob/master/metadata/en-US/images/icon.png" alt="Aegis" width="16"/> Aegis Authenticator（[Google Play](https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis) [GitHub](https://github.com/beemdevelopment/Aegis/releases) [F-Droid](https://f-droid.org/packages/com.beemdevelopment.aegis/)）
-- <img src="/Media/2fas-auth.svg" alt="2FAS Auth" height="16"/> 2FAS Auth（[Google Play](https://play.google.com/store/apps/details?id=com.twofasapp) [GitHub](https://github.com/twofas/2fas-android/releases)）
-- <img src="/Media/Google_Authenticator.svg" alt="Google Authenticator" width="16"/> Google Authenticator（[Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)）
+- <img src="https://github.com/beemdevelopment/Aegis/blob/master/metadata/en-US/images/icon.png" alt="Aegis" width="16"/> Aegis Authenticator
+   - [Google Play](https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis)
+   - [GitHub](https://github.com/beemdevelopment/Aegis/releases)
+   - [F-Droid](https://f-droid.org/packages/com.beemdevelopment.aegis/)
+- <img src="/Media/2fas-auth.svg" alt="2FAS Auth" height="16"/> 2FAS Auth
+   - [Google Play](https://play.google.com/store/apps/details?id=com.twofasapp)
+   - [GitHub](https://github.com/twofas/2fas-android/releases)
+- <img src="/Media/Google_Authenticator.svg" alt="Google Authenticator" width="16"/> Google Authenticator
+   - [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)
 
 微信小程序（算是勉强可行选择）：
 
@@ -40,8 +46,14 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 ### 密码管理器选择
 
-- <img alt="Bitwarden" src="/Media/bitwarden.svg" width="16"> Bitwarden（[Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden) [GitHub](https://github.com/bitwarden/android) [F-Droid 第三方仓库](https://mobileapp.bitwarden.com/fdroid/repo?fingerprint=BC54EA6FD1CD5175BCCCC47C561C5726E1C3ED7E686B6DB4B18BAC843A3EFE6C)）
-- <img alt="KeePassDX" src="https://raw.githubusercontent.com/Kunzisoft/KeePassDX/master/art/icon.png" width="16"> KeePassDX（[Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) [GitHub](https://github.com/Kunzisoft/KeePassDX/releases) [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)）
+- <img alt="Bitwarden" src="/Media/bitwarden.svg" width="16"> Bitwarden
+   - [Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden)
+   - [GitHub](https://github.com/bitwarden/android)
+   - [F-Droid 第三方仓库](https://mobileapp.bitwarden.com/fdroid/repo?fingerprint=BC54EA6FD1CD5175BCCCC47C561C5726E1C3ED7E686B6DB4B18BAC843A3EFE6C)
+- <img alt="KeePassDX" src="https://raw.githubusercontent.com/Kunzisoft/KeePassDX/master/art/icon.png" width="16"> KeePassDX
+   - [Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free)
+   - [GitHub](https://github.com/Kunzisoft/KeePassDX/releases)
+   - [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)
 - <img src="/Media/google-password-manager.svg" alt="Google Password Manager" width="16"/> Google Password Manager：预装 Google Play services 的 Android 设备支持
 
 ### Android 通过 adb 设置 Autofill Service（涉及密码填充）
