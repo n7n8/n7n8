@@ -56,6 +56,8 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 
 ## `.apk` 及 `.apks` 安装
 
+> 在 HyperOS 上更新或安装系统应用时，系统[要求“安装者”必须也是系统应用](https://wxxsfxyzm.github.io/InstallerX-Revived-Website/zh/guide/quick-start.html)，导致应用包管理组件（`com.miui.packageinstaller`）不能直接更新系统应用
+
 ### apk 安装工具（需要授权方式）
 
 <img src="https://wxxsfxyzm.github.io/InstallerX-Revived-Website/ic_launcher.svg" alt="InstallerX Revived" width="16" /> [InstallerX Revived](https://github.com/wxxsfxyzm/InstallerX-Revived)
