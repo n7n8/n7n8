@@ -159,7 +159,8 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 >
 > HyperOS 4.0.100.1 Beta版 更新说明包含：「新增 支持三方密码管理器，通过身份验证后，自动填充通行密钥」
 
-①卸载 HyperOS 系统自带的密码管理app：
+### 卸载 HyperOS 系统自带的“密码管理”
+
 ```
 adb shell pm uninstall --user 0 com.miui.passwords
 ```
@@ -167,9 +168,11 @@ adb shell pm uninstall --user 0 com.miui.passwords
 adb shell pm uninstall --user 0 com.miui.password
 ```
 
-②如果有root，可以安装 Xposed 模块[“修复澎湃系统通行密钥”](https://github.com/Xposed-Modules-Repo/io.github.howard20181.hyperpasskey/releases)
+### `#` root 解决方案
 
-或通过卸载`com.miui.contentcatcher`解决通行密钥问题
+①安装 Xposed 模块[“修复澎湃系统通行密钥”](https://github.com/Xposed-Modules-Repo/io.github.howard20181.hyperpasskey/releases)
+
+②卸载`com.miui.contentcatcher`：
 
 ```
 adb shell pm uninstall --user 0 com.miui.contentcatcher
