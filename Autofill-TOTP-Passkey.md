@@ -146,6 +146,7 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 - 1Password：`com.onepassword.android/.autofill.services.CredentialManagerService`
 - Dashlane：`com.dashlane/.credentialmanager.DashlaneCredentialProviderService`
 - Monica：`takagi.ru.monica/.passkey.MonicaCredentialProviderService`
+- Authnkey：`pl.lebihan.authnkey/.AuthnkeyCredentialService`
 - 小米密码管理（HyperOS 2）［不推荐］：`com.miui.contentcatcher/com.miui.credential.provider.XiaomiCredentialProviderService`
 - 小米密码管理（HyperOS 3/4 新版）［不推荐］：`com.miui.passwords/.credential.provider.XiaomiCredentialProviderService`
 
@@ -170,7 +171,7 @@ adb shell pm uninstall --user 0 com.miui.password
 adb shell pm uninstall --user 0 com.miui.contentcatcher
 ```
 
-额外推荐 Authnkey（[F-Droid](https://f-droid.org/packages/pl.lebihan.authnkey/) [GitHub源码](https://github.com/mimi89999/Authnkey)），可能会修复 HyperOS 手机的硬件通行密钥、Firefox 通行密钥问题。
+Authnkey 可以修复 HyperOS 手机的硬件通行密钥问题，可能会修复 Firefox 通行密钥问题。
 
 HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面。下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
 
