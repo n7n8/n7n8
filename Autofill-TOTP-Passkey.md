@@ -177,7 +177,7 @@ adb shell pm uninstall --user 0 com.miui.contentcatcher
 
 #### 修复硬件密钥支持
 
-Authnkey 可以修复：
+[Authnkey](https://github.com/mimi89999/Authnkey) 可以修复：
 - HyperOS 手机的硬件密钥支持缺失问题
 - 可能的 Firefox 通行密钥问题（与“由一个提供者变为多个提供者”有关）
 
