@@ -20,6 +20,10 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 
 ### 安装 `adb`
 
+> [!NOTE]
+> 
+> Windows 终端中使用 ADB 连接 Android 10 及以下设备时，通常需要手动安装 ADB 驱动。
+
 1. 下载由 Google 提供的“SDK 平台工具”并解压至任意文件夹
 
    * [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
@@ -40,10 +44,6 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 > 2. 如果使用 PowerShell 或是 Linux 及 Mac，所有 `adb` 都要替换成 `./adb`。
 
 ### 设置 `adb`
-
-> [!NOTE]
-> 
-> Windows 终端中使用 ADB 连接 Android 10 及以下设备时，通常需要手动安装 ADB 驱动。
 
 要使用 `adb`，你首先需要在 Android 设备上打开 USB 调试功能，通常需要经过以下步骤：
 
