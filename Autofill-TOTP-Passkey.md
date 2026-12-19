@@ -207,4 +207,6 @@ HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密
 
 <https://github.com/Xposed-Modules-Repo/io.github.howard20181.hyperpasskey>
 
+<https://github.com/wych/HyperOS-CN-Passkey-Fix>
+
 <https://github.com/cr-zhichen/password-manager-switch>
