@@ -44,7 +44,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 ②“数盾OTP”：清除小程序数据后仍能自动同步，但无法导出核心密钥
 
-### 密码管理器选择
+### 密码/凭据管理器选择
 
 - <img alt="Bitwarden" src="/Media/bitwarden.svg" width="16"> Bitwarden - 支持全平台云端同步；内置 TOTP 功能需要收费（或使用 Bitwarden Authenticator）
    - [Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden)
@@ -56,7 +56,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)
 - <img src="/Media/google-password-manager.svg" alt="Google Password Manager" width="16"/> Google Password Manager - 预装 Google Play services 的 Android 设备支持；可通过 Google 账号同步密码、Passkey
    - [Google Play（快捷方式）](https://play.google.com/store/apps/details?id=com.google.android.apps.credentialmanager)
-- Authnkey
+- Authnkey - 在 Android 上使用 FIDO2 安全密钥（如 YubiKey，SoloKey，Nitrokey 或 Token2）进行通行密钥身份验证。
    - [F-Droid](https://f-droid.org/packages/pl.lebihan.authnkey/)
    - [GitHub源码](https://github.com/mimi89999/Authnkey)
 
