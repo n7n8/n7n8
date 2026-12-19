@@ -159,7 +159,7 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 >
 > HyperOS 4.0.100.1 Beta版 更新说明包含：「新增 支持三方密码管理器，通过身份验证后，自动填充通行密钥」
 
-卸载 HyperOS 系统自带的密码管理app：
+①卸载 HyperOS 系统自带的密码管理app：
 ```
 adb shell pm uninstall --user 0 com.miui.passwords
 ```
@@ -167,7 +167,7 @@ adb shell pm uninstall --user 0 com.miui.passwords
 adb shell pm uninstall --user 0 com.miui.password
 ```
 
-如果有root，可以安装 Xposed 模块[“修复澎湃系统通行密钥”](https://github.com/Xposed-Modules-Repo/io.github.howard20181.hyperpasskey/releases)
+②如果有root，可以安装 Xposed 模块[“修复澎湃系统通行密钥”](https://github.com/Xposed-Modules-Repo/io.github.howard20181.hyperpasskey/releases)
 
 或通过卸载`com.miui.contentcatcher`解决通行密钥问题
 
@@ -175,11 +175,11 @@ adb shell pm uninstall --user 0 com.miui.password
 adb shell pm uninstall --user 0 com.miui.contentcatcher
 ```
 
-Authnkey 可以修复：
+③Authnkey 可以修复：
 - HyperOS 手机的硬件通行密钥问题
 - 可能的 Firefox 通行密钥问题（与“由一个提供者变为多个提供者”有关）
 
-HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面。下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
+④HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面。下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
 
 ---
 
