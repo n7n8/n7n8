@@ -58,7 +58,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [Google Play（快捷方式）](https://play.google.com/store/apps/details?id=com.google.android.apps.credentialmanager)
 - Authnkey
    - [F-Droid](https://f-droid.org/packages/pl.lebihan.authnkey/)
-   - [GitHub源码](https://github.com/mimi89999/Authnkey)）
+   - [GitHub源码](https://github.com/mimi89999/Authnkey)
 
 ### Android 通过 adb 设置 Autofill Service（涉及密码填充）
 
