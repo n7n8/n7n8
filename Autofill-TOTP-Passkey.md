@@ -183,7 +183,11 @@ adb shell pm uninstall --user 0 com.miui.contentcatcher
 
 #### 优化“创建通行密钥”、“使用通行密钥登录”界面
 
-HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面，但无法改变“设置”中隐藏的凭据提供程序的选择入口。下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
+HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面，但无法改变“设置”中隐藏的凭据提供程序的选择入口。
+
+下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
+
+安装教程：[(un)Install](/(un)Install.md)
 
 ---
 
