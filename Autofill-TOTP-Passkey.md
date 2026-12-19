@@ -56,6 +56,9 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)
 - <img src="/Media/google-password-manager.svg" alt="Google Password Manager" width="16"/> Google Password Manager - 预装 Google Play services 的 Android 设备支持；可通过 Google 账号同步密码、Passkey
    - [Google Play（快捷方式）](https://play.google.com/store/apps/details?id=com.google.android.apps.credentialmanager)
+- Authnkey
+   - [F-Droid](https://f-droid.org/packages/pl.lebihan.authnkey/)
+   - [GitHub源码](https://github.com/mimi89999/Authnkey)）
 
 ### Android 通过 adb 设置 Autofill Service（涉及密码填充）
 
@@ -169,7 +172,7 @@ adb shell pm uninstall --user 0 com.miui.contentcatcher
 
 额外推荐 Authnkey（[F-Droid](https://f-droid.org/packages/pl.lebihan.authnkey/) [GitHub源码](https://github.com/mimi89999/Authnkey)），可能会修复 HyperOS 手机的硬件通行密钥、Firefox 通行密钥问题。
 
-HyperOS 3 及以下手机建议升级 Credential Manager，下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
+HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面。下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
 
 ---
 
