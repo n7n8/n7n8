@@ -98,7 +98,7 @@ bundletool install-apks --apks=/path/to/app.apks
 
 <img src="/Media/google-play.svg" alt="Google Play" width="16" /> [Google Play Store](https://play.google.com/) - 大多数 Android 设备的默认应用商店
    
-   更新入口：
+   手动更新入口：
    - [APKMirror](https://www.apkmirror.com/apk/google-inc/google-play-store/)
    - [Uptodown](https://google-play.en.uptodown.com/android)
    - [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)
