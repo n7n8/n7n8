@@ -161,7 +161,7 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 
 #### 修复硬件密钥支持
 
-[Authnkey](https://github.com/mimi89999/Authnkey) 可以修复：
+<img src="/Media/Authnkey.png" alt="Authnkey" width="16"/> [Authnkey](https://github.com/mimi89999/Authnkey) 可以修复：
 - HyperOS 手机的硬件密钥支持缺失问题
 - 可能的 Firefox 通行密钥问题（与“由一个提供者变为多个提供者”有关）
 
