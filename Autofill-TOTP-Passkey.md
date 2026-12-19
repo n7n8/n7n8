@@ -154,6 +154,10 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 
 > [!NOTE]
 > 小米国行手机在 HyperOS 2+ 的“设置”中把凭据提供程序的选择入口隐藏了。虽然有用户发现 HyperOS 2/3 可以通过“切换首选服务再切回来”的界面操作调出隐藏选项，但 HyperOS 4 之后这个方法被普遍报告已失效，ADB 被公认是有效的非 Root 绕过手段。
+>
+> [有消息](https://v.douyin.com/EMLDyRLZKaQ/)说明，HyperOS 4.0.100 终于修好通行密钥了（目前为 Beta 版）。
+>
+> HyperOS 4.0.100 说明包含：「新增 支持三方密码管理器，通过身份验证后，自动填充通行密钥」
 
 卸载 HyperOS 系统自带的密码管理app：
 ```
@@ -171,7 +175,9 @@ adb shell pm uninstall --user 0 com.miui.password
 adb shell pm uninstall --user 0 com.miui.contentcatcher
 ```
 
-Authnkey 可以修复 HyperOS 手机的硬件通行密钥问题，可能会修复 Firefox 通行密钥问题（与“由一个提供者变为多个提供者”有关）。
+Authnkey 可以修复：
+- HyperOS 手机的硬件通行密钥问题
+- 可能的 Firefox 通行密钥问题（与“由一个提供者变为多个提供者”有关）
 
 HyperOS 3 及以下手机建议升级 Credential Manager，可以改善创建密钥的界面、选择密钥登录的界面。下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
 
