@@ -157,7 +157,7 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 >
 > 有消息（[抖音](https://v.douyin.com/EMLDyRLZKaQ/) [IT之家](https://m.ithome.com/html/1043641.htm)）说明，HyperOS 4.0.100 终于修好通行密钥了（目前为 Beta 版）。
 >
-> HyperOS 4.0.100 说明包含：「新增 支持三方密码管理器，通过身份验证后，自动填充通行密钥」
+> HyperOS 4.0.100.1 Beta版 说明包含：「新增 支持三方密码管理器，通过身份验证后，自动填充通行密钥」
 
 卸载 HyperOS 系统自带的密码管理app：
 ```
