@@ -22,7 +22,7 @@ Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟
 
 > [!NOTE]
 > 
-> Windows 终端中使用 ADB 连接 Android 10 及以下设备时，通常需要手动安装 ADB 驱动。
+> Windows 终端中使用 ADB 连接 Android 10 及以下设备时，通常需要手动安装 ADB 驱动。[（以前的）通用驱动下载网址](https://adb.clockworkmod.com/)
 
 1. 下载由 Google 提供的“SDK 平台工具”并解压至任意文件夹
 
