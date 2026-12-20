@@ -2,7 +2,7 @@
 
 Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机制。但是，这个功能在当时近乎隐形。
 
-在 2018 年，Google 在 Google I/O 大会上正式推出 Android App Bundle（AAB）发布格式，并在 2021 年强制要求所有 Google Play Store 新上架应用采用 AAB。
+在 2018 年，Google 在 Google I/O 大会上正式[推出 Android App Bundle（AAB）发布格式](https://android-developers.googleblog.com/2018/05/google-io-2018-whats-new-in-android.html)，并在 2021 年强制要求所有 Google Play Store 新上架应用采用 AAB。
 
 - `.aab`：由 Android Studio 或 Gradle 构建命令直接编译生成的文件，专门用于上传到 Google Play 等支持 App Bundle 的应用商店。它本身不是安装包，不能安装到 Android 手机。
 - `.apks`：通过命令行工具 `bundletool` 从 `.aab` 文件转换生成的安装包文件。可以通过特定的 apk 安装工具或用特定命令安装。（它其实是一个 ZIP 压缩包，里面包含 base.apk + 若干按 ABI、语言、屏幕密度拆分的 split APK，`.apkm`、`.xapk`同理）
