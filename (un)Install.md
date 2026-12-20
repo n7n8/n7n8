@@ -54,6 +54,12 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 
 非华为手机用户可通过 “设置” > “关于手机” 或类似方法查看 Android 版本；HarmonyOS 2/3/4 用户可以通过 adb 命令`adb shell getprop ro.build.version.release`查看 Android 版本
 
+| HarmonyOS | Android |
+| --- | --- |
+| 4.3 | 12 |
+| 5-6（卓易通） | 12 |
+| 7（卓易通） | 16 |
+
 ## `.apk` 及 `.apks` 安装
 
 > 在 HyperOS 上更新或安装系统应用时，系统[要求“安装者”必须也是系统应用](https://wxxsfxyzm.github.io/InstallerX-Revived-Website/zh/guide/quick-start.html)，导致应用包管理组件（`com.miui.packageinstaller`）不能直接更新系统应用
