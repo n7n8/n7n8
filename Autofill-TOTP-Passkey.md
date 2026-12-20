@@ -54,7 +54,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free)
    - [GitHub](https://github.com/Kunzisoft/KeePassDX/releases)
    - [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)
-- <img src="https://github.com/n7n8/ah-browser-fragmentation/blob/main/Media/Microsoft-Edge.svg" alt="Microsoft Edge" width="16"> Edge - 在中国大陆网络环境较为友好；可通过 Microsoft 账号同步密码、Passkey
+- <img src="https://github.com/n7n8/ah-browser-fragmentation/blob/main/Media/Microsoft-Edge.svg" alt="Microsoft Edge" width="16"> Edge (Microsoft 密码管理器) - 在中国大陆网络环境较为友好；可通过 Microsoft 账号同步密码、Passkey
    - [Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx)
    - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.microsoft.emmx)
    - [小米应用商店](https://m.app.mi.com/details?id=com.microsoft.emmx)
