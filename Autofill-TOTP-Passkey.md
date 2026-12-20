@@ -59,7 +59,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.microsoft.emmx)
    - [小米应用商店](https://m.app.mi.com/details?id=com.microsoft.emmx)
    - [联想应用商店](https://3g.lenovomm.com/redsea/com.microsoft.emmx)
-- <img src="/Media/google-password-manager.svg" alt="Google Password Manager" width="16"/> Google Password Manager - 预装 [Google Play services](https://support.google.com/android/answer/10546414?hl=zh-Hans) 的 Android 设备支持；可通过 Google 账号同步密码、Passkey
+- <img src="/Media/google-password-manager.svg" alt="Google Password Manager" width="16"/> Google Password Manager - 预装 [Google Play services](https://support.google.com/chrome/answer/6208650?hl=zh-Hans) 的 Android 设备支持；可通过 Google 账号同步密码、Passkey
    - [Google Play（快捷方式）](https://play.google.com/store/apps/details?id=com.google.android.apps.credentialmanager)
 - <img src="/Media/Authnkey.png" alt="Authnkey" width="16"/> Authnkey - 可让您在 Android 上使用 FIDO2 安全密钥（如 YubiKey，SoloKey，Nitrokey 或 Token2）进行通行密钥身份验证（包括 HyperOS）
    - [F-Droid](https://f-droid.org/packages/pl.lebihan.authnkey/)
