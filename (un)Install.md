@@ -12,7 +12,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 ## APKMirror 的 apk 这么多，该怎么选择？
 
 > [!NOTE]
-> 大部分情况：Android 版本要求符合 → 架构选 `arm64-v8a`（拿不准就选 `universal`）→ DPI 可以选 `nodpi`、`xxhdpi`
+> 大部分情况：Android 版本要求符合 → 架构选 `arm64-v8a`（拿不准就选 `universal`）→ DPI 可以选 `nodpi`、`xxhdpi`。如果想省事，最好选`.apk`
 
 ### 文件格式
 
