@@ -57,8 +57,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 | EMUI | Android |
 | --- | --- |
 | 11 | 10 |
-| HarmonyOS | Android |
-| --- | --- |
+| **HarmonyOS** | **Android** |
 | 2.0 | 9/10/11 |
 | 3.0 | 9/10/11/12 |
 | 4.0 | 10/11/12 |
