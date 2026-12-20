@@ -55,7 +55,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 非华为手机用户可通过 “设置” > “关于手机” 或类似方法查看 Android 版本；HarmonyOS 2/3/4 用户可以通过 adb 命令`adb shell getprop ro.build.version.release`查看 Android 版本
 
 | EMUI | Android |
-| --- | --- |
+| :--- | :--- |
 | 11 | 10 |
 | **HarmonyOS** | **Android** |
 | 2.0 | 9/10/11 |
