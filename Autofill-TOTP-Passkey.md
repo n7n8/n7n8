@@ -162,6 +162,7 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 - 1Password：`com.onepassword.android/.autofill.services.CredentialManagerService`
 - Dashlane：`com.dashlane/.credentialmanager.DashlaneCredentialProviderService`
 - Monica：`takagi.ru.monica/.passkey.MonicaCredentialProviderService`
+- YubiKey Passkey Enabler：`com.yubico.fido.provider/com.yubico.fido.providerservice.internal.YubiKitProviderService`
 - Authnkey：`pl.lebihan.authnkey/.AuthnkeyCredentialService`
 - 小米密码管理（HyperOS 2）［不推荐］：`com.miui.contentcatcher/com.miui.credential.provider.XiaomiCredentialProviderService`
 - 小米密码管理（HyperOS 3/4 新版）［不推荐］：`com.miui.passwords/.credential.provider.XiaomiCredentialProviderService`
