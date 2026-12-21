@@ -60,7 +60,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)
 - <img src="https://github.com/n7n8/ah-browser-fragmentation/blob/main/Media/Microsoft-Edge.svg" alt="Microsoft Edge" width="16"> Edge (Microsoft 密码管理器) - 在中国大陆网络环境较为友好；可通过 Microsoft 账号同步密码、Passkey
    - [Google Play](https://play.google.com/store/apps/details?id=com.microsoft.emmx)
-   - [官网 (CN)](https://edgemobiledownload.chinacloudsites.cn/EdgeDownloader)
+   - [微软中国 Azure 直链](https://edgemobiledownload.chinacloudsites.cn/EdgeDownloader)
    - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.microsoft.emmx)
    - [小米应用商店](https://m.app.mi.com/details?id=com.microsoft.emmx)
    - [联想应用商店](https://3g.lenovomm.com/redsea/com.microsoft.emmx)
