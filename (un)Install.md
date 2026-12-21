@@ -158,7 +158,7 @@ bundletool install-apks --apks=/path/to/app.apks
 | [OPPO应用商店](https://www.oppomobile.com/m/store.html) | 不可用❎ | 可用✅ |
 | <img src="/Media/sjqq.svg" alt="腾讯应用宝" width="16" /> [腾讯应用宝](https://sj.qq.com/) | 可用✅ | 可用✅ |
 | <img src="/Media/lestore.png" alt="联想应用商店" width="16" /> [联想应用商店](https://3g.lenovomm.com/) | 可用✅ | 可用✅ |
-| [vivo应用商店](https://h5.appstore.vivo.com.cn/) | 不可用❎ | [可用✅](https://detail-browser.vivo.com.cn/v115/index.html?appId=51699) |
+| [vivo应用商店](https://h5.appstore.vivo.com.cn/) | 可用✅ | [可用✅](https://detail-browser.vivo.com.cn/v115/index.html?appId=51699) |
 | [小米应用商店](https://m.app.mi.com/) | 可用✅ | 不可用❎ |
 
 ### 从 GitHub/官网 直接跟踪更新
