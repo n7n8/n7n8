@@ -65,8 +65,9 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 ### 硬件密钥软件
 
-- Yubico Authenticator
+- Yubico Authenticator - 由 [Yubico](https://github.com/Yubico) 开发的双重身份验证与硬件密钥应用。支持管理 [YubiKey](https://www.yubico.com/products/)
    - [Google Play](https://play.google.com/store/apps/details?id=com.yubico.yubioath)
+   - [GitHub](https://github.com/Yubico/yubioath-flutter/releases)
    - [F-Droid](https://f-droid.org/packages/com.yubico.yubioath/)
 - YubiKey Passkey Enabler
    - [Google Play](https://play.google.com/store/apps/details?id=com.yubico.fido.provider)
