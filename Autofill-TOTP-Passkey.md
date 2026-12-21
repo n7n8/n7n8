@@ -26,9 +26,9 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 ## 软件推荐
 
-### TOTP 软件
-
 > 如果无法直接访问 F-Droid：[清华源](https://mirrors.tuna.tsinghua.edu.cn/fdroid/repo/?fingerprint=43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB) [CERNET 联合镜像](https://mirrors.cernet.edu.cn/fdroid/repo/?fingerprint=43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB)
+
+### TOTP 软件
 
 - <img src="https://github.com/beemdevelopment/Aegis/blob/master/metadata/en-US/images/icon.png" alt="Aegis" width="16"/> Aegis Authenticator - 无云同步；支持自动本地备份、从多款主流验证器导入、以`.json`形式导出
    - [Google Play](https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis)
