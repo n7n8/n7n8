@@ -1,4 +1,4 @@
-## 中国大陆 Android 用户的常态（对 GitHub 尤为明显）
+# 中国大陆 Android 用户的常态（对 GitHub 尤为明显）
 
 很多用户从没用过正经密码管理器（Bitwarden、1Password、KeePass 等），账号密码全靠脑子记或手机备忘录。
 
@@ -10,7 +10,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 2FA（两步验证）配置全靠自己摸索，很多人只会用短信，或者根本懒得开。
 
-## 中国大陆 Android 的 TOTP/Passkey 落后表现
+# 中国大陆 Android 的 TOTP/Passkey 落后表现
 
 > 真正需要跨平台协作的高阶用户（如 GitHub 开发者、出海从业者、极客），发现中国大陆 Android 基本没有一个能打的 TOTP/Passkey “本土替代品”。
 
@@ -22,9 +22,11 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 而与此同时，中国大陆 iOS 用户能用系统自带的「密码」app，Autofill、TOTP、Passkey 全覆盖。
 
-## 如何配置的「身份验证与恢复凭据」服务（推荐 Google Play 环境）
+# 如何配置的「身份验证与恢复凭据」服务（推荐 Google Play 环境）
 
-### TOTP 软件选择
+## 软件推荐
+
+### TOTP 软件
 
 > 如果无法直接访问 F-Droid：[清华源](https://mirrors.tuna.tsinghua.edu.cn/fdroid/repo/?fingerprint=43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB) [CERNET 联合镜像](https://mirrors.cernet.edu.cn/fdroid/repo/?fingerprint=43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB)
 
@@ -44,7 +46,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 ②“数盾OTP”：清除小程序数据后仍能自动同步，但无法导出核心密钥
 
-### 密码/凭据管理器选择
+### 密码/凭据管理器
 
 - <img alt="Bitwarden" src="/Media/bitwarden.svg" width="16"> Bitwarden - 支持全平台云端同步；内置 TOTP 功能需要收费（或使用 [Bitwarden Authenticator](https://play.google.com/store/apps/details?id=com.bitwarden.authenticator)）
    - [Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden)
@@ -76,7 +78,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [F-Droid](https://f-droid.org/packages/pl.lebihan.authnkey/)
    - [GitHub源码](https://github.com/mimi89999/Authnkey)
 
-### Android 通过 adb 设置 Autofill Service（涉及密码填充）
+## Android 通过 adb 设置 Autofill Service（涉及密码填充）
 
 > [!NOTE]
 > Android 8.0 及以上版本内置 Autofill Framework；Android 2.3-7.1 仅支持 Google Play services（Google 密码管理器）作为系统级密码填充，第三方密码管理器在 Android 4.3-7.1 只能通过“无障碍服务”变通实现
@@ -101,7 +103,7 @@ adb shell settings get secure autofill_service
 adb shell settings put secure autofill_service com.google.android.gms/.autofill.service.AutofillService
 ```
 
-#### 一些已知的自动填充服务名
+### 一些已知的自动填充服务名
 
 <details><summary>💡点击展开/折叠</summary>
 
@@ -160,7 +162,7 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 
 </details>
 
-### Android 通过 adb 设置 Credential Service (涉及Passkey)（小米HyperOS通用）
+## Android 通过 adb 设置 Credential Service (涉及Passkey)（小米HyperOS通用）
 
 > [!NOTE]
 > Android 14 及以上版本内置 Credential Manager 接口；Android 9-13 仅支持 Google Play services（Google 密码管理器）作为 Credential Provider（Passkey 提供者）
@@ -197,7 +199,7 @@ adb shell settings put secure credential_service com.google.android.gms/com.goog
 adb shell settings put secure credential_service_primary com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService:com.x8bit.bitwarden/com.x8bit.bitwarden.Autofill.CredentialProviderService
 ```
 
-#### 一些已知的凭据服务名
+### 一些已知的凭据服务名
 
 - Google Play services（Google 密码管理器）
   ```
@@ -248,7 +250,7 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
   com.miui.passwords/.credential.provider.XiaomiCredentialProviderService
   ```
 
-### HyperOS Passkey 特殊解决方案
+## HyperOS Passkey 特殊解决方案
 
 > [!NOTE]
 > 小米国行手机在 HyperOS 2+ 的“设置”中把凭据提供程序的选择入口隐藏了。虽然有用户发现 HyperOS 2/3 可以通过“切换首选服务再切回来”的界面操作调出隐藏选项，但 HyperOS 4 之后这个方法被普遍报告已失效，ADB 被公认是有效的非 Root 绕过手段。
@@ -257,20 +259,20 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 >
 > HyperOS 4.0.100.1 Beta版 更新说明包含：「新增 支持三方密码管理器，通过身份验证后，自动填充通行密钥」
 
-#### 修复硬件密钥支持
+### 修复硬件密钥支持
 
 <img src="/Media/Authnkey.png" alt="Authnkey" width="16"/> [Authnkey](https://github.com/mimi89999/Authnkey) 可以修复：
 - HyperOS 手机的硬件密钥支持缺失问题
 - 可能的 Firefox 通行密钥问题（与“由一个提供者变为多个提供者”有关）
 
-#### 优化“创建通行密钥”、“使用通行密钥登录”界面
+### 优化“创建通行密钥”、“使用通行密钥登录”界面
 
 HyperOS 3 及以下手机建议升级 Credential Manager，可以优化“创建通行密钥”、“使用通行密钥登录”的界面，但无法改变“设置”中隐藏的凭据提供程序的选择入口。
 
 - 下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
 - 安装教程：[(un)Install - .apk 及 .apks 安装](/(un)Install.md#apk-%E5%8F%8A-apks-%E5%AE%89%E8%A3%85)
 
-#### 卸载 HyperOS 系统自带的“密码管理”
+### 卸载 HyperOS 系统自带的“密码管理”
 
 ```
 adb shell pm uninstall --user 0 com.miui.passwords
@@ -279,7 +281,7 @@ adb shell pm uninstall --user 0 com.miui.passwords
 adb shell pm uninstall --user 0 com.miui.password
 ```
 
-#### `#` root 解决方案
+### `#` root 解决方案
 
 ①安装 Xposed 模块[“修复澎湃系统通行密钥”](https://github.com/Xposed-Modules-Repo/io.github.howard20181.hyperpasskey/releases)
 
@@ -291,7 +293,7 @@ adb shell pm uninstall --user 0 com.miui.contentcatcher
 
 ---
 
-特别感谢↓
+# 特别感谢
 
 [通行密钥在 HyperOS 2 无法使用（已更新OS3）](https://web.vip.miui.com/page/info/mio/mio/detail?postId=47465346)
 
