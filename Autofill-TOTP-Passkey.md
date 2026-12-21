@@ -83,19 +83,19 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 > 前置条件：开发者设置中打开 `USB 调试`；如果是 HyperOS，需要打开 `USB 调试（安全设置）`
 
-扫描此设备所有支持Autofill Service的app及其完整组件名：
+1. 扫描此设备所有支持Autofill Service的app及其完整组件名
 
 ```
 adb shell cmd package query-services --brief -a android.service.autofill.AutofillService
 ```
 
-查看当前Autofill Service状态：
+2. 查看当前Autofill Service状态
 
 ```
 adb shell settings get secure autofill_service
 ```
 
-启用 Google 自动填充：
+3. 启用 Google 自动填充
 
 ```
 adb shell settings put secure autofill_service com.google.android.gms/.autofill.service.AutofillService
