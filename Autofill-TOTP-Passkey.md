@@ -103,7 +103,7 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 
 #### 一些已知的自动填充服务名
 
-<details><summary>点击展开/折叠</summary>
+<details><summary>💡点击展开/折叠</summary>
 
 - Google Play services（Google 密码管理器）
 ```
