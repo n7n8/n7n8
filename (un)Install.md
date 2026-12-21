@@ -128,7 +128,6 @@ bundletool install-apks --apks=/path/to/app.apks
    - [APKPure](https://apkpure.com/google-play-store-app/com.android.vending/amp)<br>
    - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.android.vending)
    - [小米应用商店](https://m.app.mi.com/details?id=com.android.vending)
-   - [vivo应用商店](https://h5.appstore.vivo.com.cn/#/details?appId=48143&frompage=associateApp)
    - [联想应用商店](https://3g.lenovomm.com/redsea/com.android.vending)
    - [apkz](https://www.apkz.com/app/com.android.vending/zh_cn.html)
 
