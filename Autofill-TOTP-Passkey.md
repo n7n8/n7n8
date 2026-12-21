@@ -106,57 +106,57 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 <details><summary>💡点击展开/折叠</summary>
 
 - Google Play services（Google 密码管理器）
-```
-com.google.android.gms/.autofill.service.AutofillService
-```
+  ```
+  com.google.android.gms/.autofill.service.AutofillService
+  ```
 - Android Credential Manager
-```
-com.android.credentialmanager/.autofill.CredentialAutofillService
-```
+  ```
+  com.android.credentialmanager/.autofill.CredentialAutofillService
+  ```
 - Bitwarden
-```
-com.x8bit.bitwarden/.Autofill.AutofillService
-```
+  ```
+  com.x8bit.bitwarden/.Autofill.AutofillService
+  ```
 - Microsoft Edge（Microsoft 密码管理器）
-```
-com.microsoft.emmx/org.chromium.chrome.browser.edge_autofill.EdgeAutofillService
-```
+  ```
+  com.microsoft.emmx/org.chromium.chrome.browser.edge_autofill.EdgeAutofillService
+  ```
 - Firefox
-```
-org.mozilla.firefox/org.mozilla.fenix.autofill.AutofillService
-```
+  ```
+  org.mozilla.firefox/org.mozilla.fenix.autofill.AutofillService
+  ```
 - Brave
-```
-com.brave.browser/org.chromium.chrome.browser.autofill.BraveAutofillService
-```
+  ```
+  com.brave.browser/org.chromium.chrome.browser.autofill.BraveAutofillService
+  ```
 - Opera
-```
-com.opera.browser/com.opera.android.autofill.OperaAutofillService
-```
+  ```
+  com.opera.browser/com.opera.android.autofill.OperaAutofillService
+  ```
 - Yandex
-```
-com.yandex.browser/.autofill.service.ExternalAutofillService
-```
+  ```
+  com.yandex.browser/.autofill.service.ExternalAutofillService
+  ```
 - KeePassDX Free
-```
-com.kunzisoft.keepass.free/com.kunzisoft.keepass.credentialprovider.autofill.KeeAutofillService
-```
+  ```
+  com.kunzisoft.keepass.free/com.kunzisoft.keepass.credentialprovider.autofill.KeeAutofillService
+  ```
 - 1Password
-```
-com.onepassword.android/.autofill.services.AutofillService
-```
+  ```
+  com.onepassword.android/.autofill.services.AutofillService
+  ```
 - Dashlane
-```
-com.dashlane/.autofillapi.AutoFillAPIService
-```
+  ```
+  com.dashlane/.autofillapi.AutoFillAPIService
+  ```
 - Monica
-```
-takagi.ru.monica/.autofill_ng.MonicaAutofillServiceNg
-```
+  ```
+  takagi.ru.monica/.autofill_ng.MonicaAutofillServiceNg
+  ```
 - 小米密码管理（HyperOS 3/4 新版）
-```
-com.miui.passwords/.newautofill.MiuiAutofillService
-```
+  ```
+  com.miui.passwords/.newautofill.MiuiAutofillService
+  ```
 
 </details>
 
@@ -200,53 +200,53 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 #### 一些已知的凭据服务名
 
 - Google Play services（Google 密码管理器）
-```
-com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService
-```
+  ```
+  com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService
+  ```
 - Bitwarden
-```
-com.x8bit.bitwarden/com.x8bit.bitwarden.Autofill.CredentialProviderService
-```
+  ```
+  com.x8bit.bitwarden/com.x8bit.bitwarden.Autofill.CredentialProviderService
+  ```
 - Microsoft Authenticator
-```
-com.azure.authenticator/com.microsoft.authenticator.passkeys.businessLogic.AuthenticatorCredentialService
-```
+  ```
+  com.azure.authenticator/com.microsoft.authenticator.passkeys.businessLogic.AuthenticatorCredentialService
+  ```
 - Microsoft Edge（Microsoft 密码管理器）
-```
-com.microsoft.emmx/org.chromium.chrome.browser.webauthn.edge.PasskeyCredentialProviderService
-```
+  ```
+  com.microsoft.emmx/org.chromium.chrome.browser.webauthn.edge.PasskeyCredentialProviderService
+  ```
 - KeePassDX Free
-```
-com.kunzisoft.keepass.free/com.kunzisoft.keepass.credentialprovider.passkey.PasskeyProviderService
-```
+  ```
+  com.kunzisoft.keepass.free/com.kunzisoft.keepass.credentialprovider.passkey.PasskeyProviderService
+  ```
 - 1Password
-```
-com.onepassword.android/.autofill.services.CredentialManagerService
-```
+  ```
+  com.onepassword.android/.autofill.services.CredentialManagerService
+  ```
 - Dashlane
-```
-com.dashlane/.credentialmanager.DashlaneCredentialProviderService
-```
+  ```
+  com.dashlane/.credentialmanager.DashlaneCredentialProviderService
+  ```
 - Monica
-```
-takagi.ru.monica/.passkey.MonicaCredentialProviderService
-```
+  ```
+  takagi.ru.monica/.passkey.MonicaCredentialProviderService
+  ```
 - YubiKey Passkey Enabler
-```
-com.yubico.fido.provider/com.yubico.fido.providerservice.internal.YubiKitProviderService
-```
+  ```
+  com.yubico.fido.provider/com.yubico.fido.providerservice.internal.YubiKitProviderService
+  ```
 - Authnkey
-```
-pl.lebihan.authnkey/.AuthnkeyCredentialService
-```
+  ```
+  pl.lebihan.authnkey/.AuthnkeyCredentialService
+  ```
 - 小米密码管理（HyperOS 2）［不推荐］
-```
-com.miui.contentcatcher/com.miui.credential.provider.XiaomiCredentialProviderService
-```
+  ```
+  com.miui.contentcatcher/com.miui.credential.provider.XiaomiCredentialProviderService
+  ```
 - 小米密码管理（HyperOS 3/4 新版）［不推荐］
-```
-com.miui.passwords/.credential.provider.XiaomiCredentialProviderService
-```
+  ```
+  com.miui.passwords/.credential.provider.XiaomiCredentialProviderService
+  ```
 
 ### HyperOS Passkey 特殊解决方案
 
