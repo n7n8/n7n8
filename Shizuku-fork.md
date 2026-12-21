@@ -16,7 +16,7 @@
 
 Android 调试桥 (`adb`) 是一个通用命令行工具，其允许您与模拟器实例或连接的 Android 设备进行通信。它可为各种设备操作提供便利，如安装和调试应用，并提供对 Unix shell（可用来在模拟器或连接的设备上运行各种命令）的访问。
 
-更多信息请查看 Android Developer（[全球站](https://developer.android.com/studio/command-line/adb) [CN站](https://developer.android.google.cn/studio/command-line/adb)。
+更多信息请查看 Android Developer（[全球站](https://developer.android.com/studio/command-line/adb) [CN站](https://developer.android.google.cn/studio/command-line/adb)）。
 
 ### 安装 `adb`
 
