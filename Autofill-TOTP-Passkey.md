@@ -61,6 +61,15 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [联想应用商店](https://3g.lenovomm.com/redsea/com.microsoft.emmx)
 - <img src="/Media/google-password-manager.svg" alt="Google Password Manager" width="16"/> Google Password Manager - 预装 [Google Play services](https://support.google.com/android/answer/10546414?hl=zh-Hans) 的 Android 设备支持；可通过 Google 账号同步密码、Passkey
    - [Google Play（快捷方式）](https://play.google.com/store/apps/details?id=com.google.android.apps.credentialmanager)
+
+### 硬件密钥软件
+
+- Yubico Authenticator
+   - [Google Play](https://play.google.com/store/apps/details?id=com.yubico.yubioath)
+   - [F-Droid](https://f-droid.org/packages/com.yubico.yubioath/)
+- YubiKey Passkey Enabler
+   - [Google Play](https://play.google.com/store/apps/details?id=com.yubico.fido.provider)
+   - [官网](https://downloads.yubico.com/products/yubikey-passkey-enabler/latest/YubiKey-Passkey-Enabler-latest.apk)
 - <img src="/Media/Authnkey.png" alt="Authnkey" width="16"/> Authnkey - 可让您在 Android 上使用 FIDO2 安全密钥（如 YubiKey，SoloKey，Nitrokey 或 Token2）进行通行密钥身份验证（包括 HyperOS）
    - [F-Droid](https://f-droid.org/packages/pl.lebihan.authnkey/)
    - [GitHub源码](https://github.com/mimi89999/Authnkey)
