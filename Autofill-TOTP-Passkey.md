@@ -97,7 +97,7 @@ adb shell settings get secure autofill_service
 
 3. 启用 Google 自动填充
 
-```bash
+```
 adb shell settings put secure autofill_service com.google.android.gms/.autofill.service.AutofillService
 ```
 
