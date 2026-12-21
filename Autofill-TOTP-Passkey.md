@@ -103,6 +103,7 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 
 #### 一些已知的自动填充服务名
 
+<details><summary>点击展开/折叠</summary>
 - Google Play services（Google 密码管理器）
 ```
 com.google.android.gms/.autofill.service.AutofillService
@@ -155,6 +156,7 @@ takagi.ru.monica/.autofill_ng.MonicaAutofillServiceNg
 ```
 com.miui.passwords/.newautofill.MiuiAutofillService
 ```
+</details>
 
 ### Android 通过 adb 设置 Credential Service (涉及Passkey)（小米HyperOS通用）
 
