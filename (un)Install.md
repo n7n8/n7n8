@@ -68,7 +68,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 | 4.2 | 11 / 12 |
 | 4.3 | 12 |
 
-| HarmonyOS | 卓易通 | Huawei Webview |
+| HarmonyOS<br>（卓易通） | Android | Huawei Webview |
 | --- | --- | --- |
 | 5 | 12 | 114 |
 | 6 | 12 | 114 |
