@@ -167,13 +167,13 @@ com.miui.passwords/.newautofill.MiuiAutofillService
 
 > 前置条件：开发者设置中打开 `USB调试`；如果是 HyperOS，需要打开 `USB 调试（安全设置）`
 
-扫描此设备所有支持Credential Service的app及其完整组件名：
+1. 扫描此设备所有支持Credential Service的app及其完整组件名
 
 ```
 adb shell cmd package query-services --brief -a android.service.credentials.CredentialProviderService
 ```
 
-查看当前Credential Service启用列表及首选：
+2. 查看当前Credential Service启用列表及首选
 
 注：`credential_service`为已开启服务列表（可以设置多个）；`credential_service_primary`为首选服务（建议只设置一个）。Android 14+支持多个凭据共存，如果启用了多个，它们会以冒号 `:` 分隔。
 
@@ -184,7 +184,7 @@ adb shell settings get secure credential_service
 adb shell settings get secure credential_service_primary
 ```
 
-更改当前 Credential Service 启用列表及首选（以 Google密码管理器、Bitwarden 为例）：
+3. 更改当前 Credential Service 启用列表及首选（以 Google密码管理器、Bitwarden 为例）
 
 建议：在 `adb shell settings put secure credential_service` 之后添加所有你需要开启的凭据服务（多个凭据服务名以冒号 `:` 分隔）；在 `adb shell settings put secure credential_service_primary` 之后只设置一个你优先选择的凭据服务。
 
