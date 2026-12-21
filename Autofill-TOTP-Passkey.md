@@ -103,19 +103,58 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 
 以下是一些已知的自动填充服务名：
 
-- Google Play services（Google 密码管理器）：`com.google.android.gms/.autofill.service.AutofillService`
-- Android Credential Manager：`com.android.credentialmanager/.autofill.CredentialAutofillService`
-- Bitwarden：`com.x8bit.bitwarden/.Autofill.AutofillService`
-- Microsoft Edge（Microsoft 密码管理器）：`com.microsoft.emmx/org.chromium.chrome.browser.edge_autofill.EdgeAutofillService`
-- Firefox：`org.mozilla.firefox/org.mozilla.fenix.autofill.AutofillService`
-- Brave：`com.brave.browser/org.chromium.chrome.browser.autofill.BraveAutofillService`
-- Opera：`com.opera.browser/com.opera.android.autofill.OperaAutofillService`
-- Yandex：`com.yandex.browser/.autofill.service.ExternalAutofillService`
-- KeePassDX Free：`com.kunzisoft.keepass.free/com.kunzisoft.keepass.credentialprovider.autofill.KeeAutofillService`
-- 1Password：`com.onepassword.android/.autofill.services.AutofillService`
-- Dashlane：`com.dashlane/.autofillapi.AutoFillAPIService`
-- Monica：`takagi.ru.monica/.autofill_ng.MonicaAutofillServiceNg`
-- 小米密码管理（HyperOS 3/4 新版）：`com.miui.passwords/.newautofill.MiuiAutofillService`
+- Google Play services（Google 密码管理器）
+```
+com.google.android.gms/.autofill.service.AutofillService
+```
+- Android Credential Manager
+```
+com.android.credentialmanager/.autofill.CredentialAutofillService
+```
+- Bitwarden
+```
+com.x8bit.bitwarden/.Autofill.AutofillService
+```
+- Microsoft Edge（Microsoft 密码管理器）
+```
+com.microsoft.emmx/org.chromium.chrome.browser.edge_autofill.EdgeAutofillService
+```
+- Firefox
+```
+org.mozilla.firefox/org.mozilla.fenix.autofill.AutofillService
+```
+- Brave
+```
+com.brave.browser/org.chromium.chrome.browser.autofill.BraveAutofillService
+```
+- Opera
+```
+com.opera.browser/com.opera.android.autofill.OperaAutofillService
+```
+- Yandex
+```
+com.yandex.browser/.autofill.service.ExternalAutofillService
+```
+- KeePassDX Free
+```
+com.kunzisoft.keepass.free/com.kunzisoft.keepass.credentialprovider.autofill.KeeAutofillService
+```
+- 1Password
+```
+com.onepassword.android/.autofill.services.AutofillService
+```
+- Dashlane
+```
+com.dashlane/.autofillapi.AutoFillAPIService
+```
+- Monica
+```
+takagi.ru.monica/.autofill_ng.MonicaAutofillServiceNg
+```
+- 小米密码管理（HyperOS 3/4 新版）
+```
+com.miui.passwords/.newautofill.MiuiAutofillService
+```
 
 ### Android 通过 adb 设置 Credential Service (涉及Passkey)（小米HyperOS通用）
 
@@ -154,7 +193,10 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 
 以下是一些已知的凭据服务名
 
-- Google Play services（Google 密码管理器）：`com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService`
+- Google Play services（Google 密码管理器）
+```
+com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService
+```
 - Bitwarden：`com.x8bit.bitwarden/com.x8bit.bitwarden.Autofill.CredentialProviderService`
 - Microsoft Authenticator：`com.azure.authenticator/com.microsoft.authenticator.passkeys.businessLogic.AuthenticatorCredentialService`
 - Microsoft Edge（Microsoft 密码管理器）：`com.microsoft.emmx/org.chromium.chrome.browser.webauthn.edge.PasskeyCredentialProviderService`
