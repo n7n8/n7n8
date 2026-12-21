@@ -141,7 +141,7 @@ adb shell settings get secure credential_service
 adb shell settings get secure credential_service_primary
 ```
 
-更改当前 Credential Service 启用列表及首选（以Google密码管理器为例）：
+更改当前 Credential Service 启用列表及首选（以 Google密码管理器、Bitwarden 为例）：
 
 建议：在 `adb shell settings put secure credential_service` 之后添加所有你需要开启的凭据服务（多个凭据服务名以冒号 `:` 分隔）；在 `adb shell settings put secure credential_service_primary` 之后只设置一个你优先选择的凭据服务。
 
@@ -149,7 +149,7 @@ adb shell settings get secure credential_service_primary
 adb shell settings put secure credential_service com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService
 ```
 ```
-adb shell settings put secure credential_service_primary com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService
+adb shell settings put secure credential_service_primary com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService:com.x8bit.bitwarden/com.x8bit.bitwarden.Autofill.CredentialProviderService
 ```
 
 以下是一些已知的凭据服务名
