@@ -154,7 +154,7 @@ bundletool install-apks --apks=/path/to/app.apks
 
 | 渠道 | 网页 | 应用商店 App |
 | --- | --- | --- |
-| <img src="/Media/coolapk.png" alt="酷安" width="16" /> [酷安](https://www.coolapk.com/) | 不可用❎ | 可用✅ |
+| <img src="/Media/coolapk.png" alt="酷安" width="16" /> 酷安 | 不可用❎ | [可用✅](https://www.coolapk.com/) |
 | [OPPO应用商店](https://www.oppomobile.com/m/store.html) | 不可用❎ | 可用✅ |
 | <img src="/Media/sjqq.svg" alt="腾讯应用宝" width="16" /> [腾讯应用宝](https://sj.qq.com/) | 可用✅ | 可用✅ |
 | <img src="/Media/lestore.png" alt="联想应用商店" width="16" /> [联想应用商店](https://3g.lenovomm.com/) | 可用✅ | 可用✅ |
