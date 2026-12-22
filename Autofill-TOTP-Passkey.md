@@ -51,9 +51,9 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 ### 密码/凭据管理器
 
 - <img alt="Bitwarden" src="/Media/bitwarden.svg" width="16"> Bitwarden - 支持全平台云端同步；内置 TOTP 功能需要收费
-   - > 不过，[Bitwarden Authenticator](https://play.google.com/store/apps/details?id=com.bitwarden.authenticator) 是免费的
-     >
-     > [自建Vaultwarden](https://github.com/isleven/vaultwarden-deployment) 可解锁大多数高级版功能
+   > 不过，[Bitwarden Authenticator](https://play.google.com/store/apps/details?id=com.bitwarden.authenticator) 是免费的
+   >
+   > [自建Vaultwarden](https://github.com/isleven/vaultwarden-deployment) 可解锁大多数高级版功能
    - [Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden)
    - [GitHub](https://github.com/bitwarden/android)
    - [F-Droid 第三方仓库](https://mobileapp.bitwarden.com/fdroid/repo?fingerprint=BC54EA6FD1CD5175BCCCC47C561C5726E1C3ED7E686B6DB4B18BAC843A3EFE6C)
