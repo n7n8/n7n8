@@ -156,7 +156,7 @@ bundletool install-apks --apks=/path/to/app.apks
 | --- | --- | --- |
 | <img src="/Media/coolapk.png" alt="酷安" width="16" /> 酷安 | 不可用❎ | [可用✅](https://www.coolapk.com/) |
 | <img src="/Media/oppo-market.png" alt="OPPO软件商店" width="16" /> OPPO软件商店 | 不可用❎ | [可用✅](https://www.oppomobile.com/m/store.html) |
-| 荣耀应用市场 | 不可用❎ | [可用✅](https://www.honor.com/cn/tech/honor-app-market/) |
+| <img src="/Media/HONOR-Appmarket.png" alt="荣耀应用市场" width="16" /> 荣耀应用市场 | 不可用❎ | [可用✅](https://www.honor.com/cn/tech/honor-app-market/) |
 | <img src="/Media/v-appstore.webp" alt="vivo应用商店" width="16" /> vivo应用商店 | 不可用❎ | [可用✅](https://detail-browser.vivo.com.cn/v115/index.html?appId=51699) |
 | <img src="/Media/sjqq.svg" alt="腾讯应用宝" width="16" /> 腾讯应用宝 | [可用✅](https://sj.qq.com/) | 可用✅ |
 | <img src="/Media/lestore.png" alt="联想应用商店" width="16" /> 联想应用商店 | [可用✅](https://3g.lenovomm.com/) | 可用✅ |
