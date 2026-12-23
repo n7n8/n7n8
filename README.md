@@ -52,7 +52,7 @@
 ---
 
 #### B
-- [Browser-Update](https://github.com/n7n8/ah-browser-fragmentation/blob/main/Posts/Browser-Update.md) — Android 浏览器更新入口
+- [Browser-Update](https://github.com/n7n8/ah-browser-fragmentation/blob/main/Posts/Browser-Update.md) — 主流 Android 浏览器更新入口
 - [Tips](/Tips.md) — 个人瞎折腾教程
 - [Font-Emoji-replace](/Font-Emoji-replace.md) — 字体替换
 
