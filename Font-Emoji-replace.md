@@ -3,6 +3,8 @@
 ### 自带 Emoji 字体的应用
 - Telegram
 - Facebook
+- WhatsApp
+- Discord
 
 ### Unicode 检索应用
 
