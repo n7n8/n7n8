@@ -4,7 +4,7 @@
 - Telegram
 - Facebook
 
-### Unicode 应用
+### Unicode 检索应用
 
 UnicodePad
 - [GitHub](https://github.com/Ryosuke839/UnicodePad)
