@@ -1,10 +1,10 @@
 ## Emoji 字体替换
 
 ### 自带 Emoji 字体的应用
-- Telegram
-- Facebook
-- WhatsApp
-- Discord
+- [Telegram](https://play.google.com/store/apps/details?id=org.telegram.messenger)
+- [Facebook](https://play.google.com/store/apps/details?id=com.facebook.katana)
+- [Messenger](https://play.google.com/store/apps/details?id=com.facebook.orca)
+- [WhatsApp](https://play.google.com/store/apps/details?id=com.whatsapp)
 
 ### Unicode 检索应用
 
