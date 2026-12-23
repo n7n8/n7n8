@@ -52,7 +52,7 @@
 ---
 
 #### B
-- [个人瞎折腾教程](/Tips.md)
+- [Tips](/Tips.md) — 个人瞎折腾教程
 - [Font-Emoji-replace](/Font-Emoji-replace.md) — 字体替换
 
 ---
