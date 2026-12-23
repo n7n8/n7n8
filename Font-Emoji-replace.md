@@ -8,6 +8,7 @@
 
 UnicodePad
 - [GitHub](https://github.com/Ryosuke839/UnicodePad)
+- [Google Play](https://play.google.com/store/apps/details?id=jp.ddo.hotmist.unicodepad)
 
 ### 浏览器网站预览&字体下载
 
