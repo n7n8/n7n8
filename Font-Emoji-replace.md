@@ -4,16 +4,23 @@
 - Telegram
 - Facebook
 
-### 浏览器网站
+### Unicode 应用
+
+UnicodePad
+- [GitHub](https://github.com/Ryosuke839/UnicodePad)
+
+### 浏览器网站预览&字体下载
 
 [Noto Color Emoji - Google Fonts](https://fonts.google.com/noto/specimen/Noto+Color+Emoji)
 
 ### 浏览器拓展
 
-Firefox：
+Firefox Add-ons：
 
 [PolyMoji](https://addons.mozilla.org/en-US/firefox/addon/polymoji/)
 
-Vivaldi、Edge Canary：
+Chrome Web Store：
+
+> 适用于 [Vivaldi](https://play.google.com/store/apps/details?id=com.vivaldi.browser)、[Edge Canary](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary)
 
 [Emoji Swap](https://chromewebstore.google.com/detail/emoji-swap/ggjmjkeaeojfdcbafefloifeaepeaeah)
