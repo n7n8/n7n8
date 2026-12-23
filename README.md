@@ -57,14 +57,6 @@
 
 ---
 
-网络连通性测试🤣：
-
-[t.cn](https://t.cn)（中国）
-
-[t.me](https://t.me)（海外）
-
----
-
 ### Social accounts
 
 [![哔哩哔哩](https://img.shields.io/badge/哔哩哔哩-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546980475210359)
