@@ -22,11 +22,11 @@
 
 > 适用于 [Vivaldi](https://play.google.com/store/apps/details?id=com.vivaldi.browser)、[Edge Canary](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary)
 
-② [TrueMoji](https://chromewebstore.google.com/detail/truemoji/elcfpmpgobljibnhecmkmpgdmljdfbbg)
+[TrueMoji](https://chromewebstore.google.com/detail/truemoji/elcfpmpgobljibnhecmkmpgdmljdfbbg)
 
 > [!NOTE]
 > Chrome 插件对于输入框内的“**实时输入文字**”的字体替换不稳定。
 
-Firefox Add-ons：
+② Firefox Add-ons：
 
 [PolyMoji](https://addons.mozilla.org/en-US/firefox/addon/polymoji/)
