@@ -27,3 +27,6 @@ Chrome Web Store：
 > 适用于 [Vivaldi](https://play.google.com/store/apps/details?id=com.vivaldi.browser)、[Edge Canary](https://play.google.com/store/apps/details?id=com.microsoft.emmx.canary)
 
 [TrueMoji](https://chromewebstore.google.com/detail/truemoji/elcfpmpgobljibnhecmkmpgdmljdfbbg)
+
+> [!NOTE]
+> 对于输入框内的“**实时输入文字**”替换不稳定。
