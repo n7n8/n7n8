@@ -41,6 +41,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [GitHub](https://github.com/twofas/2fas-android/releases)
 - <img src="/Media/Google_Authenticator.svg" alt="Google Authenticator" width="16"/> Google Authenticator - 可通过 Google 账号同步；仅支持二维码格式导出
    - [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)
+   - 下载 [出境易](https://www.chujingapp.com/) 搜索“Google Authenticator”
 
 微信小程序（算是勉强可行选择）：
 
