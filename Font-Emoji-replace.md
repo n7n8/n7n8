@@ -14,7 +14,7 @@
 
 ### 浏览器网站预览&字体下载
 
-[Noto Color Emoji - Google Fonts](https://fonts.google.com/noto/specimen/Noto+Color+Emoji)
+<img src="Media/Google-Fonts.svg" alt="Google Fonts" width="16" /> [Noto Color Emoji - Google Fonts](https://fonts.google.com/noto/specimen/Noto+Color+Emoji)
 
 ### 浏览器拓展
 
