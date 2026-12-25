@@ -1,4 +1,4 @@
-## （Android）Emoji 字体替换
+## （Android）Emoji / 字体替换
 
 ### 自带 Emoji 字体的应用
 - [Telegram](https://play.google.com/store/apps/details?id=org.telegram.messenger)
