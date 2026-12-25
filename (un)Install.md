@@ -91,7 +91,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
   - <img src="https://f-droid.org/repo/com.rosan.dhizuku/en-US/icon_elGvSe86v9ZNdprhDDNwsfc4Eeh2p1ZfcH1As09GGmE=.png" alt="Dhizuku" width="16" /> [Dhizuku](https://github.com/iamr0s/Dhizuku)
 - `$` shell（[参见](./Shizuku-fork.md)）
   - 💻 PC adb
-  - <img src="https://github.com/rushiranpise/Shizuku-Next/blob/master/docs/logo.png" alt="Shizuku-Next" width="16" /> [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
+  - <img src="/Media/Shizuku-Next.png" alt="Shizuku-Next" width="16" /> [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)
 
 > [!IMPORTANT]
 >
