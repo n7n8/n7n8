@@ -255,6 +255,10 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
   ```
   pl.lebihan.authnkey/.AuthnkeyCredentialService
   ```
+- FIDO Bridge
+  ```
+  com.token2.fidobridge/.AuthnkeyCredentialService
+  ```
 - 小米密码管理（HyperOS 2）［不推荐］
   ```
   com.miui.contentcatcher/com.miui.credential.provider.XiaomiCredentialProviderService
