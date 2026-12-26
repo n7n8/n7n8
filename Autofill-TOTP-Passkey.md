@@ -75,6 +75,9 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [Google Play](https://play.google.com/store/apps/details?id=com.yubico.yubioath)
    - [GitHub](https://github.com/Yubico/yubioath-flutter/releases)
    - [F-Droid](https://f-droid.org/packages/com.yubico.yubioath/)
+- Libre Key Companion
+   - [Google Play](https://play.google.com/store/apps/details?id=com.token2.lkcompanion)
+   - [GitHub](https://github.com/token2/librekeycompanion/releases)
 - <img src="/Media/com.token2.companion.png" alt="Token2 Companion" width="16"/> [Token2 Companion](https://www.token2.com/pages/token2-companion-app-user-guide)
    - [Google Play](https://play.google.com/store/apps/details?id=com.token2.companion)
    - [官网 APK 直链（2.3）](https://www.token2.com/soft/T2Companion%202.3.apk)
