@@ -79,7 +79,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 - <img src="https://github.com/token2/librekeycompanion/blob/main/logo.svg" alt="Libre Key Companion" width="16"/> Libre Key Companion - 开源的跨品牌硬件密钥管理工具，支持管理来自不同厂商的硬件密钥
    - [Google Play](https://play.google.com/store/apps/details?id=com.token2.lkcompanion)
    - [GitHub](https://github.com/token2/librekeycompanion/releases)
-- <img src="/Media/com.token2.companion.png" alt="Token2 Companion" width="16"/> [Token2 Companion](https://www.token2.com/pages/token2-companion-app-user-guide) - Token2 推出的  硬件密钥管理工具
+- <img src="/Media/com.token2.companion.png" alt="Token2 Companion" width="16"/> [Token2 Companion](https://www.token2.com/pages/token2-companion-app-user-guide) - Token2 推出的自家硬件密钥管理工具
    - [Google Play](https://play.google.com/store/apps/details?id=com.token2.companion)
    - [官网 APK 直链（2.3）](https://www.token2.com/soft/T2Companion%202.3.apk)
 
