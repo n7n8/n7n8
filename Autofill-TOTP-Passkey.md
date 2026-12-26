@@ -96,7 +96,9 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 建议寻找以下选项：`密码、通行密钥和自动填充`、`密码与账号`、`隐私与安全`、`语言与输入法`
 
-## Android 通过 adb 设置 Autofill Service（涉及密码填充）
+## 通过 adb 设置 `密码、通行密钥和自动填充`
+
+### 密码与自动填充
 
 > [!NOTE]
 > Android 8.0 及以上版本内置 Autofill Framework；Android 2.3-7.1 仅支持 Google Play services（Google 密码管理器）作为系统级密码填充，第三方密码管理器在 Android 4.3-7.1 只能通过“无障碍服务”变通实现
@@ -121,7 +123,7 @@ adb shell settings get secure autofill_service
 adb shell settings put secure autofill_service com.google.android.gms/.autofill.service.AutofillService
 ```
 
-### 一些已知的自动填充服务名
+#### 一些已知的自动填充服务名
 
 <details><summary>💡点击展开/折叠</summary>
 
@@ -180,7 +182,7 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 
 </details>
 
-## Android 通过 adb 设置 Credential Service (涉及Passkey)（小米HyperOS通用）
+### 通行密钥与凭据服务（小米HyperOS通用）
 
 > [!NOTE]
 > Android 14 及以上版本内置 Credential Manager 接口；Android 9-13 仅支持 Google Play services（Google 密码管理器）作为 Credential Provider（Passkey 提供者）
@@ -217,7 +219,7 @@ adb shell settings put secure credential_service com.google.android.gms/com.goog
 adb shell settings put secure credential_service_primary com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService:com.x8bit.bitwarden/com.x8bit.bitwarden.Autofill.CredentialProviderService
 ```
 
-### 一些已知的凭据服务名
+#### 一些已知的凭据服务名
 
 - Google Play services（Google 密码管理器）
   ```
