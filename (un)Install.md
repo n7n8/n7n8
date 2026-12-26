@@ -129,7 +129,6 @@ bundletool install-apks --apks=/path/to/app.apks
    - [应用宝](https://a.app.qq.com/o/simple.jsp?pkgname=com.android.vending)
    - [小米应用商店](https://m.app.mi.com/details?id=com.android.vending)
    - [联想应用商店](https://3g.lenovomm.com/redsea/com.android.vending)
-   - [apkz](https://www.apkz.com/app/com.android.vending/zh_cn.html)
 
 > [!NOTE]
 > 在预装 gms 的中国大陆 Android 手机，Google Play Store 在系统上是以“空壳”占位，名为 Google Play Services Updater，手动更新后，它将出现在你的桌面上。
