@@ -291,7 +291,7 @@ adb shell settings put secure credential_service_primary com.google.android.gms/
 
 ### 优化“创建通行密钥”、“使用通行密钥登录”界面
 
-HyperOS 3 及以下手机建议升级 Credential Manager，可以优化“创建通行密钥”、“使用通行密钥登录”的界面，但无法改变“设置”中隐藏的凭据提供程序的选择入口。
+HyperOS 3 及以下手机（不包括 MIUI）建议升级 Credential Manager，可以优化“创建通行密钥”、“使用通行密钥登录”的界面，但无法改变“设置”中隐藏的凭据提供程序的选择入口。
 
 - 下载链接：[GitHub](https://github.com/n7n8/n7n8/releases/tag/Xiaomi)
 - 安装教程：[(un)Install - .apk 及 .apks 安装](/(un)Install.md#apk-%E5%8F%8A-apks-%E5%AE%89%E8%A3%85)
