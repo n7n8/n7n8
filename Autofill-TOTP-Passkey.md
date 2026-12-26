@@ -43,7 +43,9 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)
    - 下载 [出境易](https://www.chujingapp.com/) 搜索“Google Authenticator”
 
-微信小程序（算是勉强可行选择）：
+#### 微信小程序
+
+> 微信小程序只能算是勉强可行选择
 
 ①“二次验证码Free2FA”：清除小程序数据后仍能自动同步，可以导出核心密钥
 
