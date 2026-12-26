@@ -76,10 +76,10 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [Google Play](https://play.google.com/store/apps/details?id=com.yubico.yubioath)
    - [GitHub](https://github.com/Yubico/yubioath-flutter/releases)
    - [F-Droid](https://f-droid.org/packages/com.yubico.yubioath/)
-- <img src="https://github.com/token2/librekeycompanion/blob/main/logo.svg" alt="Libre Key Companion" width="16"/> Libre Key Companion
+- <img src="https://github.com/token2/librekeycompanion/blob/main/logo.svg" alt="Libre Key Companion" width="16"/> Libre Key Companion - 开源的跨品牌硬件安全密钥管理工具，支持管理来自不同厂商的安全密钥
    - [Google Play](https://play.google.com/store/apps/details?id=com.token2.lkcompanion)
    - [GitHub](https://github.com/token2/librekeycompanion/releases)
-- <img src="/Media/com.token2.companion.png" alt="Token2 Companion" width="16"/> [Token2 Companion](https://www.token2.com/pages/token2-companion-app-user-guide)
+- <img src="/Media/com.token2.companion.png" alt="Token2 Companion" width="16"/> [Token2 Companion](https://www.token2.com/pages/token2-companion-app-user-guide) - Token2 官方推出的专有硬件安全密钥管理工具
    - [Google Play](https://play.google.com/store/apps/details?id=com.token2.companion)
    - [官网 APK 直链（2.3）](https://www.token2.com/soft/T2Companion%202.3.apk)
 
