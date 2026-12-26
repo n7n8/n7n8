@@ -92,9 +92,9 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [GitHub源码](https://github.com/mimi89999/Authnkey)
    - [Google Play（Token2 的 Fork 版本）](https://play.google.com/store/apps/details?id=com.token2.fidobridge)
 
-## 设置界面中的选项
+## Android 设置界面的 Autofill & Passkey 导航
 
-建议寻找以下选项：`密码、通行密钥和自动填充`、`密码与账号`、`安全与隐私`、`隐私与安全`、`语言与输入法`
+建议寻找以下选项：`密码、通行密钥和自动填充`、`密码与账号`、`隐私与安全`、`语言与输入法`
 
 ## Android 通过 adb 设置 Autofill Service（涉及密码填充）
 
