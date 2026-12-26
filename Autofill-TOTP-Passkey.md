@@ -77,7 +77,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [F-Droid](https://f-droid.org/packages/com.yubico.yubioath/)
 - [Token2 Companion](https://www.token2.com/pages/token2-companion-app-user-guide)
    - [Google Play](https://play.google.com/store/apps/details?id=com.token2.companion)
-   - [官网 APK 直链（2.3）](https://www.token2.com/soft/T2Companion%202.3.apk)）
+   - [官网 APK 直链（2.3）](https://www.token2.com/soft/T2Companion%202.3.apk)
 - <img src="/Media/YubiKey Passkey Enabler.png" alt="YubiKey Passkey Enabler" width="16"/> YubiKey Passkey Enabler - 由 [Yubico](https://github.com/Yubico) 开发的 Passkey 应用，可让您在 Android 上使用 [YubiKey](https://www.yubico.com/products/) 进行通行密钥身份验证
    - [Google Play](https://play.google.com/store/apps/details?id=com.yubico.fido.provider)
    - [官网 APK 直链](https://downloads.yubico.com/products/yubikey-passkey-enabler/latest/YubiKey-Passkey-Enabler-latest.apk)
