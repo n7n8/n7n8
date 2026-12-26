@@ -90,6 +90,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 - <img src="/Media/Authnkey.png" alt="Authnkey" width="16"/> Authnkey - 可让您在 Android 上使用 FIDO2 安全密钥（如 YubiKey，SoloKey，Nitrokey 或 Token2）进行通行密钥身份验证（包括 HyperOS）
    - [F-Droid](https://f-droid.org/packages/pl.lebihan.authnkey/)
    - [GitHub源码](https://github.com/mimi89999/Authnkey)
+   - [Google Play（Token2 的 Fork 版本）](https://play.google.com/store/apps/details?id=com.token2.fidobridge)
 
 ## Android 通过 adb 设置 Autofill Service（涉及密码填充）
 
