@@ -71,7 +71,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 
 ### 硬件密钥软件
 
-- <img src="/Media/Yubico Authenticator.png" alt="Yubico Authenticator" width="16"/> Yubico Authenticator - 由 [Yubico](https://github.com/Yubico) 开发的双重身份验证与 [YubiKey](https://www.yubico.com/products/) 硬件密钥管理应用
+- <img src="/Media/Yubico Authenticator.png" alt="Yubico Authenticator" width="16"/> [Yubico Authenticator](https://www.yubico.com/products/yubico-authenticator/) - 由 [Yubico](https://github.com/Yubico) 开发的双重身份验证与 [YubiKey](https://www.yubico.com/products/) 硬件密钥管理应用
    - [Google Play](https://play.google.com/store/apps/details?id=com.yubico.yubioath)
    - [GitHub](https://github.com/Yubico/yubioath-flutter/releases)
    - [F-Droid](https://f-droid.org/packages/com.yubico.yubioath/)
