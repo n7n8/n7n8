@@ -103,6 +103,7 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 
 Cross Profile Test App
 - [欧加真ROM下载站](https://yun.daxiaamu.com/files/%E5%B8%B8%E7%94%A8APP/CrossProfileTestApp/)
+- [Android 开源项目](https://source.android.com/docs/compatibility/cts/downloads)
 
 ### 安装 `.apk` 的 adb 命令
 
