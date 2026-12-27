@@ -99,6 +99,11 @@ Android 5.0（Lollipop，API 21，2014 年发布）开始引入 split APKs 机�
 >
 > 🛑 [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)已经停更，且[在Android 17+出现兼容问题](https://github.com/bugragungoz/shizuqu/blob/main/docs/ANDROID17.md)，需要及时切换至 Fork 版！！！参见 [Shizuku-Configuration](./Shizuku-fork.md)
 
+### ColorOS 应用安装器替换为原生
+
+Cross Profile Test App
+- [欧加真ROM下载站](https://yun.daxiaamu.com/files/%E5%B8%B8%E7%94%A8APP/CrossProfileTestApp/)
+
 ### 安装 `.apk` 的 adb 命令
 
 安装单个 `.apk` 文件
