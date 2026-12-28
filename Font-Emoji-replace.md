@@ -18,7 +18,8 @@
 
 ### 字体下载
 
-[NotoColorEmojiFlags.ttf](https://drive.google.com/file/d/1R4xZXpFF2d6A6wUdzKcakH41BTzIG5gK/view?usp=drivesdk)
+- [天珩全字庫](http://cheonhyeong.com/Traditional/download.html)
+- [NotoColorEmojiFlags.ttf](https://drive.google.com/file/d/1R4xZXpFF2d6A6wUdzKcakH41BTzIG5gK/view?usp=drivesdk)
 
 ### 浏览器拓展
 
