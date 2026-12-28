@@ -29,6 +29,8 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
 ## 软件推荐
 
 > 如果无法直接访问 F-Droid：[清华源](https://mirrors.tuna.tsinghua.edu.cn/fdroid/repo/?fingerprint=43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB) [CERNET 联合镜像](https://mirrors.cernet.edu.cn/fdroid/repo/?fingerprint=43238D512C1E5EB2D6569F4A3AFBF5523418B82E0A3ED1552770ABB9A9C9CCAB)
+>
+> 中国移动云盘需登录且开启“电脑模式”
 
 ### TOTP 软件
 
