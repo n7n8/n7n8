@@ -16,6 +16,10 @@
 
 <img src="Media/Google-Fonts.svg" alt="Google Fonts" width="16" /> [Noto Color Emoji - Google Fonts](https://fonts.google.com/noto/specimen/Noto+Color+Emoji)
 
+### 字体下载
+
+[NotoColorEmojiFlags.ttf](https://drive.google.com/file/d/1R4xZXpFF2d6A6wUdzKcakH41BTzIG5gK/view?usp=drivesdk)
+
 ### 浏览器拓展
 
 ① Chrome Web Store：
