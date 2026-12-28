@@ -21,6 +21,13 @@
 - [天珩全字庫](http://cheonhyeong.com/Traditional/download.html)
 - [NotoColorEmojiFlags.ttf](https://drive.google.com/file/d/1R4xZXpFF2d6A6wUdzKcakH41BTzIG5gK/view?usp=drivesdk)
 
+### 输入法
+
+- WM Keyboard
+   - [Google Play](https://play.google.com/store/apps/details?id=com.wasimaster.wmkeyboard)
+   - [GitHub](https://github.com/wasi-master/wmkeyboard/releases)
+   - [F-Droid](https://f-droid.org/packages/com.wasimaster.wmkeyboard/)
+
 ### 浏览器拓展
 
 ① Chrome Web Store：
