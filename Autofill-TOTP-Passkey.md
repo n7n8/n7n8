@@ -56,6 +56,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [Google Play](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden)
    - [GitHub](https://github.com/bitwarden/android)
    - [F-Droid 第三方仓库](https://mobileapp.bitwarden.com/fdroid/repo?fingerprint=BC54EA6FD1CD5175BCCCC47C561C5726E1C3ED7E686B6DB4B18BAC843A3EFE6C)
+   - [当快软件园](https://m.downkuai.com/android/176680.html)
 - <img alt="KeePassDX" src="https://raw.githubusercontent.com/Kunzisoft/KeePassDX/master/art/icon.png" width="16"> KeePassDX - 不内置云同步，数据保存在本地的`.kdbx`文件；集成 HOTP/TOTP 动态验证码
    - [Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free)
    - [GitHub](https://github.com/Kunzisoft/KeePassDX/releases)
