@@ -91,6 +91,7 @@ TOTP 找不到好用的（找到能云同步或能本地导出的更难），一
    - [F-Droid](https://f-droid.org/packages/pl.lebihan.authnkey/)
    - [GitHub源码](https://github.com/mimi89999/Authnkey)
    - [中国移动云盘](https://yun.139.com/shareweb/#/w/i/2zZhrkbHnJzl4)
+      - 版本号：1.3.0 (14)
    - [Google Play（Token2 的 Fork 版本）](https://play.google.com/store/apps/details?id=com.token2.fidobridge)
 
 ## Android 设置界面的 Autofill & Passkey 导航
