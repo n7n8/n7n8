@@ -8,9 +8,9 @@
 
 ### Unicode 检索应用
 
-<img src="https://raw.githubusercontent.com/Ryosuke839/UnicodePad/images/market.png" alt="UnicodePad" width="16" /> UnicodePad
-- [GitHub](https://github.com/Ryosuke839/UnicodePad)
-- [Google Play](https://play.google.com/store/apps/details?id=jp.ddo.hotmist.unicodepad)
+- <img src="https://raw.githubusercontent.com/Ryosuke839/UnicodePad/images/market.png" alt="UnicodePad" width="16" /> UnicodePad
+   - [GitHub](https://github.com/Ryosuke839/UnicodePad)
+   - [Google Play](https://play.google.com/store/apps/details?id=jp.ddo.hotmist.unicodepad)
 
 ### 浏览器网站预览&字体下载
 
