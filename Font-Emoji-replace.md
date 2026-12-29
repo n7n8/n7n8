@@ -23,7 +23,7 @@
 - [Sealie](https://github.com/iebb/sealie)
 - [NotoColorEmojiFlags.ttf](https://drive.google.com/file/d/1R4xZXpFF2d6A6wUdzKcakH41BTzIG5gK/view?usp=drivesdk)
 
-### 输入法
+### 支持更改 Emoji 字体的输入法
 
 - WM Keyboard
    - [Google Play](https://play.google.com/store/apps/details?id=com.wasimaster.wmkeyboard)
