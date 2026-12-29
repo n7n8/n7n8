@@ -12,12 +12,10 @@
    - [GitHub](https://github.com/Ryosuke839/UnicodePad)
    - [Google Play](https://play.google.com/store/apps/details?id=jp.ddo.hotmist.unicodepad)
 
-### 浏览器网站预览&字体下载
-
-<img src="Media/Google-Fonts.svg" alt="Google Fonts" width="16" /> [Noto Color Emoji - Google Fonts](https://fonts.google.com/noto/specimen/Noto+Color+Emoji)
-
 ### 字体下载
 
+- <img src="Media/Google-Fonts.svg" alt="Google Fonts" width="16" /> [Google Fonts](https://fonts.google.com)（可在网站预览字体）
+   - [Noto Color Emoji](https://fonts.google.com/noto/specimen/Noto+Color+Emoji)
 - [天珩全字庫](http://cheonhyeong.com/Traditional/download.html)
 - [遍黑体](https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project)
 - [Sealie](https://github.com/iebb/sealie)
