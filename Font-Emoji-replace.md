@@ -16,7 +16,9 @@
 
 - <img src="Media/Google-Fonts.svg" alt="Google Fonts" width="16" /> [Google Fonts](https://fonts.google.com)（可在网站预览字体）
    - [Noto Color Emoji](https://fonts.google.com/noto/specimen/Noto+Color+Emoji)
-   - [Noto Sans SC（思源黑体）](https://fonts.google.com/noto/specimen/Noto+Sans+SC?preview.script=Hans)
+   - 思源黑体 - 搭配遍黑体使用
+      - [Noto Sans SC](https://fonts.google.com/noto/specimen/Noto+Sans+SC?preview.script=Hans)
+      - [Noto Sans TC](https://fonts.google.com/noto/specimen/Noto+Sans+TC?preview.script=Hant)
 - [遍黑体](https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project) - 搭配思源黑体使用
 - [天珩全字庫](http://cheonhyeong.com/Traditional/download.html)
 - [Sealie](https://github.com/iebb/sealie)
