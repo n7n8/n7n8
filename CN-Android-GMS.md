@@ -69,6 +69,16 @@ GitHub 仓库推荐：[FCMGuard-HyperOS](https://github.com/ReedGAOOO/FCMGuard-H
 
 Magisk 模块推荐：[Unlock CN GMS](https://github.com/fei-ke/unlock-cn-gms)
 
+### Google 锁及“恢复出厂设置”
+
+> [!WARNING]
+>
+> “恢复出厂设置”前，需要退出 OEM 账号、Google 账号！
+
+“恢复出厂设置”前如果没有退出 Google 账号，“恢复出厂设置”后就设置不了锁屏密码，然后下载不了一些软件
+
+如果恢复，需要想办法重新登陆原来的 Google 账号（可能需要使用 Windows/macOS/Linux 电脑作为代理热点）
+
 ---
 
 ### 特别感谢
