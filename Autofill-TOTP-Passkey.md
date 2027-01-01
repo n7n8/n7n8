@@ -190,6 +190,10 @@ adb shell settings put secure autofill_service com.google.android.gms/.autofill.
 
 ### 通行密钥与凭据服务（小米HyperOS通用）
 
+> 部分第三方凭证提供商（如 Bitwarden）在密码库锁定时会通过 Android Credential Manager API 返回一个 “需要认证”（Authentication Action）的信号。
+>
+> 国际 Android 能处理这个信号，并弹出 Bitwarden 的解锁界面。但部分中国大陆 Android（如 HyperOS）的凭证管理器被魔改，忽略了这个信号，导致 Bitwarden 无法展示解锁 UI。因此在部分中国大陆 Android 系统，使用默认支持密码库锁定（如 Bitwarden）的第三方凭证提供商时，需要手动解锁密码库。
+
 > [!NOTE]
 > Android 14 及以上版本内置 Credential Manager 接口；Android 9-13 仅支持 Google Play services（Google 密码管理器）作为 Credential Provider（Passkey 提供者）
 
