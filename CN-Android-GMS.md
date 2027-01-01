@@ -73,7 +73,7 @@ Magisk 模块推荐：[Unlock CN GMS](https://github.com/fei-ke/unlock-cn-gms)
 
 > [!WARNING]
 >
-> “恢复出厂设置”前，需要退出 OEM 账号、Google 账号！
+> “恢复出厂设置”前，必须退出 OEM 账号、Google 账号！
 
 “恢复出厂设置”前如果没有退出 Google 账号，“恢复出厂设置”后就无法设置锁屏密码、下载不了第三方软件
 
