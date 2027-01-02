@@ -22,7 +22,8 @@
 - [遍黑体](https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project) - 搭配思源黑体使用
 - [天珩全字庫](http://cheonhyeong.com/Traditional/download.html)
 - [Sealie](https://github.com/iebb/sealie)
-- [NotoColorEmojiFlags.ttf](https://drive.google.com/file/d/1R4xZXpFF2d6A6wUdzKcakH41BTzIG5gK/view?usp=drivesdk)
+- Emoji 旗帜
+   - [NotoColorEmojiFlags.ttf](https://drive.google.com/file/d/1R4xZXpFF2d6A6wUdzKcakH41BTzIG5gK/view?usp=drivesdk)
 
 ### 支持更改 Emoji 字体的输入法
 
